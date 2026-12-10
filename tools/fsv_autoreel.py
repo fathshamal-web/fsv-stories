@@ -229,12 +229,8 @@ def make_bg():
 def make_header(pill):
     hd = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(hd)
-    cx, cy, r = 120, 150, 52
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(10, 22, 44), outline=BLUE, width=5)
-    f = F(INTER_B, 38)
-    d.text((cx - d.textlength("FSV", font=f) / 2, cy - 30), "FSV", font=f, fill=WHITE)
-    f2 = F(INTER_M, 11)
-    d.text((cx - d.textlength("SPORTS · NEWS", font=f2) / 2, cy + 14), "SPORTS · NEWS", font=f2, fill=(180, 200, 255))
+    logo = Image.open(FONTS / "FSV_logo.png").convert("RGBA").resize((116, 116), Image.LANCZOS)
+    hd.alpha_composite(logo, (62, 92))
     x = 190
     for w_, c in (("FSV ", WHITE), ("SPORTS ", YEL), ("& NEWS", WHITE)):
         fh = F(INTER_B, 40)
