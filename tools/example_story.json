@@ -1,0 +1,20 @@
+{
+  "id": "sample-mbappe-konsa",
+  "type": "hidden_reason",
+  "league": "Champions League",
+  "date": "9 Dec",
+  "score": "Arsenal 2-4 Real Madrid",
+  "slots": {"player": "Mbappé", "club": "Arsenal"},
+  "hook": 1,
+  "hook_ml": "എംബാപ്പെ രണ്ട് ഗോൾ. രണ്ടും ഒരേ പിഴവിൽ നിന്ന്.",
+  "beats": [
+    {"card": "Goal 1 · under 2 min", "text": "He drifted across Ezri Konsa and smashed it high.", "ml": "രണ്ട് മിനിറ്റ് തികയും മുമ്പ് കോൺസയെ മറികടന്നു."},
+    {"card": "Goal 2 · 19'", "text": "Same defender. This time he went straight through him.", "ml": "19-ആം മിനിറ്റ്. അതേ ഡിഫൻഡർ."},
+    {"card": "78 > Messi's 77", "text": "78 Champions League goals, one more than Messi had before turning 28.", "ml": "ചാമ്പ്യൻസ് ലീഗിൽ 78 ഗോൾ."}
+  ],
+  "question": "KONSA OR THE SYSTEM?",
+  "question_ml": "കോൺസയുടെ പിഴവോ, സിസ്റ്റത്തിന്റെയോ?",
+  "caption": {"en": "Mbappé scored twice and both goals came at the same defender. Konsa's fault, or Arsenal's system?", "ml": "എംബാപ്പെയുടെ രണ്ട് ഗോളുകളും ഒരേ ഡിഫൻഡറെ മറികടന്ന്."},
+  "hashtags": ["#Mbappe", "#RealMadrid", "#ChampionsLeague"],
+  "sources": ["https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal"]
+}
