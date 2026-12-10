@@ -1,0 +1,30 @@
+{
+  "id": "rough-sea-alert-uae-20261210",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "10 Dec",
+  "headline_card": ["ROUGH SEA ALERT", "TILL SAT 6AM"],
+  "hook_ml": "ഒമാൻ കടലിൽ കടൽക്ഷോഭ മുന്നറിയിപ്പ്. ശനിയാഴ്ച രാവിലെ 6 വരെ.",
+  "beats": [
+    {"card": "Oman Sea · till Sat 6am", "text": "NCM's rough sea alert for the Oman Sea runs until 6am on Saturday, 12 December.", "ml": "ഒമാൻ കടലിലെ മുന്നറിയിപ്പ് ഡിസംബർ 12 ശനിയാഴ്ച രാവിലെ 6 വരെ."},
+    {"card": "Waves up to 8 feet", "text": "Winds up to 45 km/h and waves up to 8 feet offshore. Keep off beaches and breakwaters.", "ml": "തിരമാല 8 അടി വരെ. ബീച്ചിലും പാറക്കെട്ടിലും പോകരുത്."},
+    {"card": "Gusts up to 60 km/h", "text": "Coasts and islands can see gusts up to 60 km/h, with blowing dust inland on Friday too.", "ml": "തീരത്ത് കാറ്റ് 60 കി.മീ വരെ. ഉൾപ്രദേശങ്ങളിൽ പൊടിക്കാറ്റ്."},
+    {"card": "Jebel Jais 8.1°C", "text": "Jais Mountain in Ras Al Khaimah dropped to 8.1°C at 5am Thursday, the lowest in the UAE.", "ml": "റാസൽഖൈമയിലെ ജബൽ ജൈസിൽ 8.1 ഡിഗ്രി. രാജ്യത്തെ ഏറ്റവും കുറഞ്ഞ താപനില."}
+  ],
+  "question": "FEELING THE COLD?",
+  "question_ml": "നിങ്ങളുടെ എമിറേറ്റിൽ തണുപ്പ് എങ്ങനെയുണ്ട്?",
+  "caption": {
+    "en": "Rough sea alert on the Oman Sea until 6am Saturday, with waves up to 8 feet.\nNCM says gusts can reach 60 km/h on the coast, and Jebel Jais dropped to 8.1°C on Thursday. Conditions ease from Saturday.\nHow cold is it in your emirate?",
+    "ml": "ഒമാൻ കടലിൽ ശനിയാഴ്ച രാവിലെ 6 വരെ കടൽക്ഷോഭ മുന്നറിയിപ്പ്, കടലിൽ ഇറങ്ങരുത്.",
+    "hi": "ओमान सागर में शनिवार सुबह 6 बजे तक ऊंची लहरों की चेतावनी, समुद्र से दूर रहें।",
+    "bn": "ওমান সাগরে শনিবার সকাল ৬টা পর্যন্ত উত্তাল সমুদ্রের সতর্কতা, সাগর থেকে দূরে থাকুন।",
+    "search": "uae weather today rough sea alert ncm jebel jais cold"
+  },
+  "hashtags": ["#UAEWeather", "#NCM", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/weather/uae-weekend-weather-cold-snap-continues-as-jebel-jais-drops-to-81c-rough-seas-expected-until-saturday-1.500778275",
+    "https://gulfnews.com/uae/weather/uae-weather-alert-temperatures-to-drop-further-as-winds-reach-60kmh-rough-seas-expected-1.500777924",
+    "https://www.khaleejtimes.com/uae/weather/december-10-2026"
+  ]
+}
