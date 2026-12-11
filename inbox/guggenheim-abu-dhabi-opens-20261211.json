@@ -1,0 +1,31 @@
+{
+  "id": "guggenheim-abu-dhabi-opens-20261211",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "11 Dec",
+  "headline_card": ["GUGGENHEIM", "ABU DHABI", "OPENS TODAY"],
+  "hook_ml": "ഗുഗ്ഗൻഹൈം അബുദാബി ഇന്ന് മുതൽ എല്ലാവർക്കുമായി തുറന്നു.",
+  "beats": [
+    {"card": "Saadiyat · from 11 Dec", "text": "The Frank Gehry museum on Saadiyat Island opens to the public today, Friday 11 December.", "ml": "സഅദിയാത്ത് ദ്വീപിലെ മ്യൂസിയം ഇന്ന്, ഡിസംബർ 11 വെള്ളിയാഴ്ച മുതൽ പൊതുജനങ്ങൾക്ക്."},
+    {"card": "Tickets Dh70", "text": "General entry is Dh70. Visitors aged 60 and above and People of Determination get in free.", "ml": "ടിക്കറ്റ് 70 ദിർഹം. 60 വയസ്സിന് മുകളിലുള്ളവർക്കും നിശ്ചയദാർഢ്യമുള്ളവർക്കും സൗജന്യം."},
+    {"card": "28 galleries · 500+ artists", "text": "28 galleries show work by more than 500 artists from 80 countries, including Emiratis.", "ml": "28 ഗാലറികൾ. 80 രാജ്യങ്ങളിൽ നിന്ന് 500-ലധികം കലാകാരന്മാർ."},
+    {"card": "Fri-Sun till 10pm", "text": "Open 10am to 10pm Friday to Sunday and 10am to 6.30pm Monday to Thursday.", "ml": "വെള്ളി മുതൽ ഞായർ വരെ രാത്രി 10 വരെ. മറ്റ് ദിവസങ്ങളിൽ വൈകിട്ട് 6.30 വരെ."}
+  ],
+  "question": "WILL YOU GO THIS WEEKEND?",
+  "question_ml": "ഈ വീക്കെൻഡിൽ നിങ്ങൾ പോകുന്നുണ്ടോ?",
+  "caption": {
+    "en": "Guggenheim Abu Dhabi opens to the public today.\nTickets are Dh70, with free entry for visitors aged 60 and above and People of Determination. 28 galleries, more than 500 artists, and a three-day opening programme from 11 to 13 December.\nWill you visit this weekend?",
+    "ml": "ഗുഗ്ഗൻഹൈം അബുദാബി ഇന്ന് തുറന്നു, ടിക്കറ്റ് 70 ദിർഹം.",
+    "hi": "गुगेनहाइम अबू धाबी आज से आम लोगों के लिए खुला, टिकट 70 दिरहम।",
+    "bn": "গুগেনহাইম আবুধাবি আজ থেকে সবার জন্য খোলা, টিকিট ৭০ দিরহাম।",
+    "search": "guggenheim abu dhabi opening tickets price timings saadiyat"
+  },
+  "hashtags": ["#GuggenheimAbuDhabi", "#AbuDhabi", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/abu-dhabi/sheikh-khaled-officially-opens-guggenheim-abu-dhabi-museum-1.500776157",
+    "https://www.tribuneindia.com/news/business/guggenheim-abu-dhabi-opens-today-with-artist-commissions-exhibitions-and-public-programming",
+    "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-collection-500-artists-from-over-80-countries",
+    "https://khaleejtimes.com/uae/guggenheim-abu-dhabi-museum-tickets-available-december-11-2026-opening"
+  ]
+}
