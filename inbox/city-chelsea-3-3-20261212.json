@@ -1,0 +1,31 @@
+{
+  "id": "city-chelsea-3-3-20261212",
+  "type": "controversy",
+  "breaking": false,
+  "league": "Premier League",
+  "date": "12 Dec",
+  "score": "Man City 3-3 Chelsea",
+  "slots": {},
+  "hook": 1,
+  "hook_ml": "ആറ് ഗോൾ, രണ്ട് നീണ്ട VAR പരിശോധന. കോൾവിൽ രണ്ട് വശത്തും ഗോളടിച്ചു.",
+  "beats": [
+    {"card": "20' · Colwill 0-1", "text": "Levi Colwill put Chelsea ahead from a set piece in the first half.", "ml": "20-ആം മിനിറ്റിൽ കോൾവിൽ ചെൽസിയെ മുന്നിലെത്തിച്ചു."},
+    {"card": "52' 62' · City 2-1", "text": "Haaland levelled after the break and Ndiaye put City in front ten minutes later.", "ml": "ഹാലണ്ടും എൻഡിയായെയും ഗോളടിച്ചു. സിറ്റി 2-1 മുന്നിൽ."},
+    {"card": "75' 78' · Chelsea 2-3", "text": "Rogers headed in and Palmer scored after a long VAR check ruled him onside.", "ml": "റോജേഴ്സും പാമറും ഗോളടിച്ചു. നീണ്ട VAR പരിശോധനയ്ക്ക് ശേഷം പാമറിന്റെ ഗോൾ നിലനിന്നു."},
+    {"card": "84' · Colwill own goal", "text": "Colwill turned into his own net. VAR checked a foul on him and let the goal stand.", "ml": "84-ആം മിനിറ്റിൽ കോൾവിലിന്റെ സെൽഫ് ഗോൾ. VAR ഗോൾ അനുവദിച്ചു."}
+  ],
+  "question": "FOUL ON COLWILL OR NOT?",
+  "question_ml": "കോൾവിലിനെതിരെ ഫൗൾ ഉണ്ടായിരുന്നോ?",
+  "caption": {
+    "en": "Six goals, two long VAR checks and Colwill scored at both ends.\nChelsea led 3-2 at the Etihad until Colwill's own goal in the 84th minute after VAR looked at a possible foul on him. Was VAR right to let it stand?",
+    "ml": "സിറ്റിയും ചെൽസിയും 3-3 സമനില. കോൾവിൽ രണ്ട് വശത്തും ഗോളടിച്ചു.",
+    "hi": "मैन सिटी और चेल्सी का मैच 3-3 से ड्रॉ, कोलविल ने दोनों तरफ गोल किए।",
+    "bn": "ম্যান সিটি ও চেলসির ম্যাচ ৩-৩ ড্র, কলউইল দুই দিকেই গোল করলেন।",
+    "search": "man city chelsea 3-3 colwill own goal var palmer haaland"
+  },
+  "hashtags": ["#ManCity", "#Chelsea", "#PremierLeague"],
+  "sources": [
+    "https://sports.yahoo.com/soccer/articles/manchester-city-3-3-chelsea-193822966.html",
+    "https://esteemedkompany.com/2026/12/12/manchester-city-3-chelsea-3-is-it-point-gained-or-two-points-dropped-for-enzo-marescas-side-this-evening/"
+  ]
+}
