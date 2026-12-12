@@ -1,0 +1,30 @@
+{
+  "id": "uae-saudi-flights-20261212",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE",
+  "date": "12 Dec",
+  "headline_card": ["UAE-SAUDI FLIGHTS", "SOME RESUME"],
+  "hook_ml": "യുഎഇ-സൗദി വിമാനങ്ങൾ: ചിലത് വീണ്ടും തുടങ്ങി, ചിലത് ഇപ്പോഴും റദ്ദ്.",
+  "beats": [
+    {"card": "Etihad · until 31 Dec", "text": "Etihad has cancelled Abu Dhabi flights to Riyadh and Dammam until 31 December.", "ml": "അബുദാബിയിൽ നിന്ന് റിയാദ്, ദമ്മാം ഇത്തിഹാദ് വിമാനങ്ങൾ ഡിസംബർ 31 വരെ റദ്ദാക്കി."},
+    {"card": "Emirates · Jeddah back", "text": "Emirates has resumed some Dubai-Jeddah flights, but Riyadh and Dammam stay suspended.", "ml": "എമിറേറ്റ്സ് ദുബായ്-ജിദ്ദ സർവീസ് ഭാഗികമായി തുടങ്ങി. റിയാദും ദമ്മാമും ഇല്ല."},
+    {"card": "Air Arabia · Sharjah", "text": "Air Arabia has reportedly restarted Sharjah flights to Riyadh, Dammam and Taif. Abha is still off.", "ml": "ഷാർജയിൽ നിന്ന് റിയാദ്, ദമ്മാം, തായിഫ് എയർ അറേബ്യ വിമാനങ്ങൾ വീണ്ടും തുടങ്ങിയതായി റിപ്പോർട്ട്."},
+    {"card": "Before you fly", "text": "Check your flight status with the airline before going to the airport.", "ml": "എയർപോർട്ടിൽ പോകും മുമ്പ് എയർലൈനിൽ ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് ഉറപ്പാക്കുക."}
+  ],
+  "question": "IS YOUR FLIGHT ON?",
+  "question_ml": "നിങ്ങളുടെ ഫ്ലൈറ്റ് ഉണ്ടോ? ഇന്നുതന്നെ പരിശോധിക്കൂ.",
+  "caption": {
+    "en": "Some UAE-Saudi flights are back, others stay cancelled.\nEtihad's Abu Dhabi to Riyadh and Dammam flights are off until 31 December, while Emirates has resumed some Jeddah services. Are you flying to Saudi this month?",
+    "ml": "യുഎഇ-സൗദി വിമാനങ്ങൾ: യാത്രയ്ക്ക് മുമ്പ് എയർലൈനിൽ സ്റ്റാറ്റസ് നോക്കുക.",
+    "hi": "यूएई-सऊदी उड़ानें: कुछ फिर शुरू, कुछ अभी भी रद्द।",
+    "bn": "ইউএই-সৌদি ফ্লাইট: কিছু আবার চালু, কিছু এখনও বাতিল।",
+    "search": "uae saudi flights cancelled etihad emirates air arabia riyadh"
+  },
+  "hashtags": ["#UAE", "#Etihad", "#Emirates"],
+  "sources": [
+    "https://www.khaleejtimes.com/world/mena/uae-saudi-flights-some-airlines-resume-services-as-cancellations-continue",
+    "https://www.gulf-insider.com/uae-saudi-flights-some-airlines-resume/",
+    "https://www.airtraveler.club/news/etihad-extends-abu-dhabi-riyadh-dammam-suspensions-december-2026/"
+  ]
+}

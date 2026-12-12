@@ -1,0 +1,28 @@
+{
+  "id": "uae-cold-fog-20261212",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "12 Dec",
+  "headline_card": ["COLD NIGHTS", "FOG CHANCE SUNDAY"],
+  "hook_ml": "ജബൽ ജൈസിൽ 5.2 ഡിഗ്രി. ഞായർ രാവിലെ മൂടൽമഞ്ഞിന് സാധ്യത.",
+  "beats": [
+    {"card": "Jebel Jais · 5.2°C", "text": "Jebel Jais in Ras Al Khaimah dropped to 5.2°C at 4:15am on Friday, the NCM said.", "ml": "റാസൽഖൈമയിലെ ജബൽ ജൈസിൽ വെള്ളി പുലർച്ചെ 5.2 ഡിഗ്രി."},
+    {"card": "Down to 14°C", "text": "Some areas of the UAE could dip to 14°C.", "ml": "ചില പ്രദേശങ്ങളിൽ താപനില 14 ഡിഗ്രി വരെ താഴാം."},
+    {"card": "Fog · tonight to Sun am", "text": "Fog or mist is possible in some inland areas overnight and on Sunday morning.", "ml": "ഇന്ന് രാത്രി മുതൽ ഞായർ രാവിലെ വരെ ഉൾപ്രദേശങ്ങളിൽ മൂടൽമഞ്ഞ് വരാം."}
+  ],
+  "question": "DRIVING EARLY SUNDAY?",
+  "question_ml": "ഞായർ രാവിലെ ഡ്രൈവ് ചെയ്യുന്നുണ്ടോ? ശ്രദ്ധിക്കൂ.",
+  "caption": {
+    "en": "Jebel Jais hit 5.2°C and fog may return on Sunday morning.\nSome inland areas could see fog or mist overnight and some parts may dip to 14°C. Are you feeling the UAE winter yet?",
+    "ml": "യുഎഇയിൽ തണുപ്പ് കൂടുന്നു. ഞായർ രാവിലെ മൂടൽമഞ്ഞിന് സാധ്യത.",
+    "hi": "यूएई में ठंड बढ़ी, रविवार सुबह कोहरे की संभावना।",
+    "bn": "ইউএইতে ঠান্ডা বাড়ছে, রবিবার সকালে কুয়াশার সম্ভাবনা।",
+    "search": "uae weather fog jebel jais temperature ncm"
+  },
+  "hashtags": ["#UAEWeather", "#JebelJais", "#UAE"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/weather/december-12-2026",
+    "https://gulfnews.com/uae/weather/uae-weather-update-cloudy-skies-rough-seas-as-temperature-drops-to-52c-in-jebel-jais-1.500779758"
+  ]
+}

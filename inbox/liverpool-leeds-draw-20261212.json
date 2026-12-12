@@ -1,0 +1,32 @@
+{
+  "id": "liverpool-leeds-draw-20261212",
+  "type": "hidden_reason",
+  "breaking": false,
+  "league": "Premier League",
+  "date": "12 Dec",
+  "score": "Liverpool 0-0 Leeds",
+  "slots": {},
+  "hook": 0,
+  "hook_ml": "18 ഷോട്ട്, ഒരു ഗോൾ പോലുമില്ല. ആൻഫീൽഡിൽ ലിവർപൂളിന് വീണ്ടും നിരാശ.",
+  "beats": [
+    {"card": "No Van Dijk", "text": "Van Dijk missed out with a swollen knee, ending his run of 53 straight league starts.", "ml": "മുട്ടിലെ നീര് കാരണം വാൻ ഡൈക്ക് കളിച്ചില്ല."},
+    {"card": "18 shots · 0 goals", "text": "Liverpool had 18 shots and 2.35 xG at Anfield and still could not score.", "ml": "18 ഷോട്ട് എടുത്തിട്ടും ലിവർപൂളിന് ഗോൾ നേടാനായില്ല."},
+    {"card": "71' · Calvert-Lewin", "text": "Leeds' best chance: Calvert-Lewin headed wide from close range in the 71st minute.", "ml": "71-ആം മിനിറ്റിൽ കാൽവർട്ട്-ലൂയിൻ അടുത്തുനിന്ന് ഹെഡർ പുറത്തേക്ക് വിട്ടു."},
+    {"card": "1 win in 5", "text": "Iraola's Liverpool have one win in five games in all competitions and stay 3rd.", "ml": "അവസാന അഞ്ച് കളിയിൽ ഒരു ജയം മാത്രം. ലിവർപൂൾ ഇപ്പോഴും മൂന്നാമത്."}
+  ],
+  "question": "VAN DIJK OR THE ATTACK?",
+  "question_ml": "വാൻ ഡൈക്കിന്റെ അഭാവമോ, മുന്നേറ്റനിരയുടെ പിഴവോ?",
+  "caption": {
+    "en": "18 shots, 2.35 xG and no goal for Liverpool against Leeds.\nVan Dijk was out with a swollen knee and Calvert-Lewin missed a big header for Leeds. Was it the missing captain or the finishing?",
+    "ml": "വാൻ ഡൈക്ക് ഇല്ലാതെ ലിവർപൂൾ ലീഡ്സിനോട് 0-0 സമനില.",
+    "hi": "वैन डाइक के बिना लिवरपूल लीड्स के खिलाफ 0-0 पर रुका।",
+    "bn": "ভ্যান ডাইক ছাড়া লিভারপুল লিডসের সাথে ০-০ ড্র করল।",
+    "search": "liverpool leeds 0-0 van dijk injury premier league"
+  },
+  "hashtags": ["#Liverpool", "#LFC", "#PremierLeague"],
+  "sources": [
+    "https://www.espn.com/soccer/report/_/gameId/401878743",
+    "https://theanalyst.com/articles/liverpool-vs-leeds-stats-premier-league-december-2026",
+    "https://khanlist.com/story/liverpool-0-0-leeds-reds-stumble-again-as-anfield-struggles-b12bd754"
+  ]
+}
