@@ -1,0 +1,32 @@
+{
+  "id": "lazio-roma-var-gasperini-20261213",
+  "type": "controversy",
+  "breaking": false,
+  "league": "Serie A",
+  "date": "13 Dec",
+  "slots": {"manager": "Gasperini"},
+  "hook": 1,
+  "hook_ml": "റോമ ഡെർബിയിൽ സൂലെയുടെ ഗോൾ VAR റദ്ദാക്കി. പ്രതിഷേധിച്ച ഗാസ്പെരിനിക്ക് ചുവപ്പ് കാർഡ്.",
+  "beats": [
+    {"card": "1st vs 2nd · Rome derby", "text": "Lazio and Roma met as Serie A's top two, and the score was 1-1 after Noslin and Malen goals.", "ml": "ലീഗിലെ ഒന്നും രണ്ടും സ്ഥാനക്കാർ തമ്മിലുള്ള ഡെർബി. നോസ്ലിനും മാലനും ഗോൾ നേടി, സ്കോർ 1-1."},
+    {"card": "Soulé · just before HT", "text": "Soulé curled a shot into the top corner, but referee Maresca went to the VAR monitor.", "ml": "ഹാഫ് ടൈമിന് തൊട്ടുമുമ്പ് സൂലെ മനോഹരമായ ഗോൾ നേടി. പക്ഷേ റഫറി മറെസ്ക VAR മോണിറ്ററിലേക്ക് പോയി."},
+    {"card": "Dybala handball", "text": "The goal was ruled out for a Dybala handball at the start of the move, in Roma's own half.", "ml": "നീക്കത്തിന്റെ തുടക്കത്തിൽ റോമയുടെ പകുതിയിൽ ഡിബാലയുടെ കൈയിൽ പന്ത് തട്ടിയെന്ന് പറഞ്ഞ് ഗോൾ റദ്ദാക്കി."},
+    {"card": "Red card · Gasperini", "text": "Roma argued a Lazio touch had reset play. Gasperini protested hard and was sent off.", "ml": "ലാസിയോ താരം പന്ത് തൊട്ടതോടെ ആ നീക്കം അവസാനിച്ചെന്ന് റോമ വാദിച്ചു. ശക്തമായി പ്രതിഷേധിച്ച ഗാസ്പെരിനിയെ പുറത്താക്കി."}
+  ],
+  "question": "GOAL OR NO GOAL?",
+  "question_ml": "ഗോൾ അനുവദിക്കണമായിരുന്നോ?",
+  "caption": {
+    "en": "VAR wrong again? Soulé's stunner in the Rome derby was wiped out and Gasperini was sent off.\nThe goal was cancelled for a Dybala handball at the start of the move, while Roma say a Lazio touch had already reset play. Goal or no goal?",
+    "ml": "റോമ ഡെർബിയിൽ സൂലെയുടെ ഗോൾ VAR റദ്ദാക്കി, ഗാസ്പെരിനിക്ക് ചുവപ്പ് കാർഡ്.",
+    "hi": "रोम डर्बी में VAR ने सूले का गोल रद्द किया, गास्पेरिनी को रेड कार्ड मिला।",
+    "bn": "রোম ডার্বিতে VAR সুলের গোল বাতিল করল, গাসপেরিনি লাল কার্ড পেলেন।",
+    "search": "lazio roma derby var soule goal disallowed gasperini red card dybala handball"
+  },
+  "hashtags": ["#LazioRoma", "#SerieA", "#VAR"],
+  "sources": [
+    "https://sport.sky.it/calcio/serie-a/2026/12/13/gasperini-espulsione-lazio-roma-ricostruzione",
+    "https://www.gianlucadimarzio.com/news-calcio/lazio-roma-gol-annullato-soul-rosso-gasperini-serie-a-news-500660",
+    "https://www.tuttosport.com/news/calcio/serie-a/2026/12/13-153257514/lazio-roma_diretta_formazioni_e_risultato_del_derby_in_tempo_reale_gattuso-gasperini_per_la_vetta",
+    "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153257049/lazio-roma_diretta_serie_a_segui_il_derby_tra_gattuso_e_gasperini_partita_e_risultato_live"
+  ]
+}

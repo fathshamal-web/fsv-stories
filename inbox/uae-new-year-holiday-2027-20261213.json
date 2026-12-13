@@ -1,0 +1,30 @@
+{
+  "id": "uae-new-year-holiday-2027-20261213",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "13 Dec",
+  "headline_card": ["NEW YEAR HOLIDAY", "FRIDAY, JAN 1", "GOVT + PRIVATE"],
+  "hook_ml": "പുതുവർഷത്തിന് യുഎഇയിൽ അവധി. ജനുവരി 1 വെള്ളിയാഴ്ച സർക്കാർ, സ്വകാര്യ മേഖലകൾക്ക് അവധി.",
+  "beats": [
+    {"card": "Fri 1 Jan 2027 · day off", "text": "The UAE confirmed Friday, January 1, 2027 as a public holiday for New Year.", "ml": "2027 ജനുവരി 1 വെള്ളിയാഴ്ച പുതുവർഷ പൊതു അവധിയായി യുഎഇ പ്രഖ്യാപിച്ചു."},
+    {"card": "Federal govt + private", "text": "The holiday covers federal government staff and private sector workers, per FAHR and MoHRE.", "ml": "ഫെഡറൽ സർക്കാർ ജീവനക്കാർക്കും സ്വകാര്യ മേഖലയിലെ തൊഴിലാളികൾക്കും അവധി ബാധകമാണ്."},
+    {"card": "Up to 3 days off", "text": "If your weekend is Saturday and Sunday, you get three days off, from January 1 to 3.", "ml": "ശനിയും ഞായറും അവധിയുള്ളവർക്ക് ജനുവരി 1 മുതൽ 3 വരെ മൂന്ന് ദിവസം തുടർച്ചയായി അവധി."},
+    {"card": "Back on Mon 4 Jan", "text": "Federal government offices reopen on Monday, January 4, 2027.", "ml": "ഫെഡറൽ സർക്കാർ ഓഫീസുകൾ ജനുവരി 4 തിങ്കളാഴ്ച വീണ്ടും തുറക്കും."}
+  ],
+  "question": "WHERE ARE YOU SPENDING NEW YEAR?",
+  "question_ml": "പുതുവർഷം എവിടെ ആഘോഷിക്കും?",
+  "caption": {
+    "en": "New Year holiday confirmed in the UAE: Friday, January 1, 2027 is off for federal government and private sector staff.\nWith a Saturday and Sunday weekend, that means three days off from January 1 to 3. Where are you spending New Year?",
+    "ml": "യുഎഇയിൽ ജനുവരി 1 വെള്ളിയാഴ്ച സർക്കാർ, സ്വകാര്യ മേഖലകൾക്ക് പുതുവർഷ അവധി.",
+    "hi": "यूएई में 1 जनवरी 2027, शुक्रवार को सरकारी और निजी क्षेत्र की नए साल की छुट्टी।",
+    "bn": "ইউএইতে ১ জানুয়ারি ২০২৭, শুক্রবার সরকারি ও বেসরকারি খাতে নববর্ষের ছুটি।",
+    "search": "uae new year holiday 2027 january 1 private sector long weekend"
+  },
+  "hashtags": ["#UAE", "#NewYear2027", "#UAEHoliday"],
+  "sources": [
+    "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147",
+    "https://www.khaleejtimes.com/uae/new-year-2027-uae-announces-up-to-3-day-public-holiday-for-govt-private-employees",
+    "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for"
+  ]
+}
