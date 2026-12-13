@@ -1,0 +1,29 @@
+{
+  "id": "dubai-record-budget-20261213",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "13 Dec",
+  "headline_card": ["DUBAI'S BIGGEST", "BUDGET EVER", "DH403.5 BILLION"],
+  "hook_ml": "ദുബായിയുടെ ചരിത്രത്തിലെ ഏറ്റവും വലിയ ബജറ്റ്. മൂന്ന് വർഷത്തേക്ക് 403.5 ബില്യൺ ദിർഹം.",
+  "beats": [
+    {"card": "2027 to 2029 · Dh403.5bn", "text": "Sheikh Mohammed approved Dh403.5 billion in spending for Dubai over 2027 to 2029.", "ml": "2027 മുതൽ 2029 വരെ 403.5 ബില്യൺ ദിർഹം ചെലവിന് ശൈഖ് മുഹമ്മദ് അംഗീകാരം നൽകി."},
+    {"card": "Up about 33%", "text": "The last three-year cycle was Dh302.7 billion, so spending rises by about a third.", "ml": "കഴിഞ്ഞ മൂന്ന് വർഷത്തെ ബജറ്റ് 302.7 ബില്യൺ ആയിരുന്നു. ഏകദേശം 33 ശതമാനം വർധന."},
+    {"card": "2027 · Dh119.1bn", "text": "For 2027 alone, Dubai plans Dh119.1 billion in spending and Dh114.8 billion in revenue.", "ml": "2027-ൽ മാത്രം 119.1 ബില്യൺ ചെലവ്, 114.8 ബില്യൺ വരുമാനം."},
+    {"card": "54% · roads & economy", "text": "54% of 2027 spending goes to economy, infrastructure and transport, 21% to social development.", "ml": "54 ശതമാനം റോഡ്, ഗതാഗതം, സാമ്പത്തിക മേഖലയ്ക്ക്. 21 ശതമാനം ആരോഗ്യം, വിദ്യാഭ്യാസം ഉൾപ്പെടുന്ന സാമൂഹിക മേഖലയ്ക്ക്."}
+  ],
+  "question": "WHAT SHOULD DUBAI FIX FIRST?",
+  "question_ml": "ദുബായ് ആദ്യം എന്ത് മെച്ചപ്പെടുത്തണം?",
+  "caption": {
+    "en": "Dubai just approved its biggest budget ever: Dh403.5 billion for 2027 to 2029.\nThat is about 33% more than the last cycle, and 54% of next year's spending goes to the economy, infrastructure and transport. What should Dubai spend it on first?",
+    "ml": "ദുബായിയുടെ ഏറ്റവും വലിയ ബജറ്റ്: 2027 മുതൽ 2029 വരെ 403.5 ബില്യൺ ദിർഹം.",
+    "hi": "दुबई का अब तक का सबसे बड़ा बजट: 2027 से 2029 के लिए 403.5 अरब दिरहम।",
+    "bn": "দুবাইয়ের সবচেয়ে বড় বাজেট: ২০২৭ থেকে ২০২৯ সালের জন্য ৪০৩.৫ বিলিয়ন দিরহাম।",
+    "search": "dubai budget 2027 2029 dh403.5 billion sheikh mohammed record"
+  },
+  "hashtags": ["#Dubai", "#UAE", "#DubaiBudget"],
+  "sources": [
+    "https://gulfnews.com/uae/government/sheikh-mohammed-approves-dubais-largest-ever-budget-with-dh4035-billion-in-spending-1.500782009",
+    "https://www.emirates247.com/business/dubai-announces-largest-ever-budget-of-dh4035-billion-for-2027-2029/8773"
+  ]
+}
