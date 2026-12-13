@@ -1,0 +1,33 @@
+{
+  "id": "hoffenheim-bayern-3-1-20261213",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "Bundesliga",
+  "date": "13 Dec",
+  "score": "Hoffenheim 3-1 Bayern",
+  "upset": true,
+  "slots": {"big_club": "Bayern", "small_team": "Hoffenheim"},
+  "hook": 0,
+  "hook_ml": "15-ആം സ്ഥാനത്തുള്ള ഹോഫൻഹൈം ബയേണിനെ 3-1ന് തോൽപ്പിച്ചു. ഈ സീസണിൽ ബയേണിന്റെ ആദ്യ ലീഗ് തോൽവി.",
+  "beats": [
+    {"card": "Hložek · 19' pen & 65'", "text": "Adam Hložek scored twice for Hoffenheim, a penalty in the 19th minute and another in the 65th.", "ml": "ആദം ഹ്ലോസെക് ഹോഫൻഹൈമിനായി രണ്ട് ഗോൾ നേടി. 19-ആം മിനിറ്റിൽ പെനാൽറ്റി, പിന്നെ 65-ആം മിനിറ്റിൽ."},
+    {"card": "Brown · 29'", "text": "Nathaniel Brown headed Bayern level at 29'. Ulreich then saved an Asllani penalty at 32'.", "ml": "29-ആം മിനിറ്റിൽ നഥാനിയൽ ബ്രൗണിന്റെ ഹെഡറിൽ ബയേൺ സമനില നേടി. 32-ആം മിനിറ്റിൽ അസ്ലാനിയുടെ പെനാൽറ്റി ഉൾറൈക്ക് തടഞ്ഞു."},
+    {"card": "Asllani · 85'", "text": "Fisnik Asllani made up for his missed penalty with the third goal in the 85th minute.", "ml": "പെനാൽറ്റി നഷ്ടപ്പെടുത്തിയ ഫിസ്നിക് അസ്ലാനി 85-ആം മിനിറ്റിൽ മൂന്നാം ഗോൾ നേടി."},
+    {"card": "First league loss", "text": "Bayern's first Bundesliga defeat this season leaves Kompany's side four points behind leaders Dortmund.", "ml": "ഈ സീസണിൽ ബയേണിന്റെ ആദ്യ ബുണ്ടസ്‌ലിഗ തോൽവി. ഒന്നാമതുള്ള ഡോർട്മുണ്ടുമായി ഇപ്പോൾ നാല് പോയിന്റ് വ്യത്യാസം."}
+  ],
+  "question": "IS KOMPANY'S BAYERN IN TROUBLE?",
+  "question_ml": "കൊമ്പനിയുടെ ബയേൺ പ്രതിസന്ധിയിലാണോ?",
+  "caption": {
+    "en": "Embarrassed again: Hoffenheim, 15th before kick-off, beat Bayern 3-1 for their first league defeat of the season.\nHložek scored twice and Asllani sealed it at 85', days after Bayern lost 5-3 to Slavia Prague in the Champions League. Is Kompany's Bayern in trouble?",
+    "ml": "ഹോഫൻഹൈം 3-1 ബയേൺ. ഈ സീസണിൽ ബയേണിന്റെ ആദ്യ ലീഗ് തോൽവി.",
+    "hi": "हॉफेनहाइम 3-1 बायर्न, इस सीज़न बायर्न की पहली लीग हार।",
+    "bn": "হফেনহাইম ৩-১ বায়ার্ন, এই মৌসুমে বায়ার্নের প্রথম লিগ হার।",
+    "search": "hoffenheim bayern 3-1 hlozek asllani bundesliga kompany first defeat"
+  },
+  "hashtags": ["#Bayern", "#Bundesliga", "#Hoffenheim"],
+  "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410",
+    "https://sports.yahoo.com/soccer/articles/bayern-suffer-first-league-defeat-183052679.html",
+    "https://www.vavel.com/en-us/soccer/2026/12/13/1283605-hoffenheim-vs-bayern-munich-live-score-bundesliga.html"
+  ]
+}
