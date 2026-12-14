@@ -1,0 +1,31 @@
+{
+  "id": "blasters-takeover-collapse-20261214",
+  "type": "local_identity",
+  "breaking": false,
+  "league": "ISL",
+  "date": "14 Dec",
+  "slots": {"club": "Kerala Blasters"},
+  "hook": 2,
+  "hook_ml": "കേരള ബ്ലാസ്റ്റേഴ്സിനെ വാങ്ങാനുള്ള യുഎഇ ഗ്രൂപ്പിന്റെ കരാർ തകർന്നു.",
+  "beats": [
+    {"card": "Deal signed · Sept 2026", "text": "Kerala Blasters' owners Magnum Sports agreed in September to sell the club to UAE group Al Fursan.", "ml": "സെപ്റ്റംബറിൽ ക്ലബ്ബിനെ യുഎഇയിലെ അൽ ഫുർസാന് വിൽക്കാൻ മാഗ്നം സ്പോർട്സ് കരാർ ഒപ്പിട്ടു."},
+    {"card": "Only first payment made", "text": "Magnum says Al Fursan paid the first instalment, then missed every later deadline despite extensions.", "ml": "ആദ്യ ഗഡു മാത്രമാണ് അടച്ചതെന്നും പിന്നീടുള്ള എല്ലാ തീയതികളും തെറ്റിച്ചെന്നും മാഗ്നം പറയുന്നു."},
+    {"card": "Costs from July 2026", "text": "Magnum says Al Fursan also failed to cover running costs, including salaries, it took on from July.", "ml": "ജൂലൈ മുതൽ ശമ്പളം ഉൾപ്പെടെയുള്ള ചെലവുകൾ ഏറ്റെടുത്തിട്ടും അത് നൽകിയില്ലെന്നും മാഗ്നം ആരോപിക്കുന്നു."},
+    {"card": "Magnum · legal action", "text": "Magnum says the club stays with it and it is taking legal action. Al Fursan has not replied yet.", "ml": "ക്ലബ്ബ് മാഗ്നത്തിന്റെ കൈയിൽ തുടരും. നിയമനടപടിയിലേക്ക് നീങ്ങുന്നു. അൽ ഫുർസാൻ പ്രതികരിച്ചിട്ടില്ല."}
+  ],
+  "question": "WHO SHOULD OWN THE BLASTERS?",
+  "question_ml": "ബ്ലാസ്റ്റേഴ്സിന്റെ ഉടമ ആരാകണം?",
+  "caption": {
+    "en": "Every Malayali Kerala Blasters fan needs to see this: the UAE takeover of the club has collapsed.\nMagnum Sports says buyer Al Fursan paid only the first instalment, missed later deadlines and walked away in December. Magnum keeps the club and is taking legal action. Who should own the Blasters?",
+    "ml": "യുഎഇ ഗ്രൂപ്പിന്റെ ഏറ്റെടുക്കൽ തകർന്നു, ബ്ലാസ്റ്റേഴ്സ് മാഗ്നം സ്പോർട്സിന്റെ കൈയിൽ തുടരും.",
+    "hi": "केरला ब्लास्टर्स को खरीदने की यूएई ग्रुप की डील टूट गई।",
+    "bn": "কেরালা ব্লাস্টার্স কেনার ইউএই গ্রুপের চুক্তি ভেঙে গেল।",
+    "search": "kerala blasters takeover al fursan magnum sports isl ownership"
+  },
+  "hashtags": ["#KeralaBlasters", "#ISL", "#KBFC"],
+  "sources": [
+    "https://www.theweek.in/news/sports/2026/12/14/isl-2026-17-turmoil-in-kerala-blasters-continues-magnum-sports-breaks-silence.html",
+    "https://khelnow.com/football/indian-football-isl-2026-27-kerala-blasters-ownership-remains-with-magnum-sports-after-al-fursan-deal-collapse",
+    "https://revsportz.in/kerala-blasters-takeover-collapses-as-magnum-sports-accuses-al-fursan-of-payment-defaults/"
+  ]
+}
