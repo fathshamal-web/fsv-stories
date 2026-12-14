@@ -1,0 +1,30 @@
+{
+  "id": "abu-dhabi-nye-fireworks-20261214",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "14 Dec",
+  "headline_card": ["AL WATHBA NYE", "70-MIN FIREWORKS", "7,000 DRONES"],
+  "hook_ml": "പുതുവർഷ രാവിൽ അബുദാബി അൽ വത്ബയിൽ 70 മിനിറ്റ് നീളുന്ന വെടിക്കെട്ട്.",
+  "beats": [
+    {"card": "Thu 31 Dec · 3pm to 2am", "text": "Sheikh Zayed Festival in Al Wathba opens from 3pm to 2am on New Year's Eve.", "ml": "ഡിസംബർ 31 വ്യാഴാഴ്ച ഉച്ചയ്ക്ക് 3 മുതൽ പുലർച്ചെ 2 വരെ ഷെയ്ഖ് സായിദ് ഫെസ്റ്റിവൽ തുറന്നിരിക്കും."},
+    {"card": "70 minutes at midnight", "text": "The midnight fireworks will run for 70 minutes, eight minutes longer than last year's 62.", "ml": "അർദ്ധരാത്രിയിലെ വെടിക്കെട്ട് 70 മിനിറ്റ്. കഴിഞ്ഞ വർഷത്തേക്കാൾ 8 മിനിറ്റ് കൂടുതൽ."},
+    {"card": "7,000 drones · 9:45pm", "text": "A 7,000-drone show counts down to 2027, and 700,000 balloons go up at 9:45pm.", "ml": "7,000 ഡ്രോണുകളുടെ ഷോയും രാത്രി 9:45ന് 7 ലക്ഷം ബലൂണുകളും ഉണ്ടാകും."},
+    {"card": "7 record attempts", "text": "Organisers will try to set seven Guinness World Records on the night. Entry is Dh10.", "ml": "ഏഴ് ഗിന്നസ് ലോക റെക്കോർഡുകൾക്കാണ് ശ്രമം. പ്രവേശന ഫീസ് 10 ദിർഹം."}
+  ],
+  "question": "WHERE WILL YOU WATCH THE FIREWORKS?",
+  "question_ml": "പുതുവർഷ വെടിക്കെട്ട് എവിടെ നിന്ന് കാണും?",
+  "caption": {
+    "en": "Abu Dhabi's Al Wathba plans a 70-minute fireworks show and 7,000 drones to welcome 2027.\nSheikh Zayed Festival opens 3pm to 2am on December 31, releases 700,000 balloons at 9:45pm and will attempt seven Guinness World Records. Where will you watch the fireworks?",
+    "ml": "പുതുവർഷ രാവിൽ അൽ വത്ബയിൽ 70 മിനിറ്റ് വെടിക്കെട്ടും 7,000 ഡ്രോണുകളും.",
+    "hi": "नए साल की रात अबू धाबी के अल वथबा में 70 मिनट की आतिशबाज़ी और 7,000 ड्रोन।",
+    "bn": "নববর্ষের রাতে আবুধাবির আল ওয়াথবায় ৭০ মিনিটের আতশবাজি ও ৭,০০০ ড্রোন।",
+    "search": "abu dhabi new year eve 2027 fireworks al wathba sheikh zayed festival drones"
+  },
+  "hashtags": ["#AbuDhabi", "#NewYear2027", "#UAE"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/new-year-2027-in-uae-70-min-fireworks-7000-drones-700000-balloons-over-al-wathba",
+    "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-host-worlds-largest-new-year-celebration-1.500783367",
+    "https://gulfbusiness.com/en/2026/abu-dhabi/abu-dhabi-new-years-eve-70-minute-fireworks-7000-drones-and-700000-balloons/"
+  ]
+}
