@@ -1,0 +1,33 @@
+{
+  "id": "palace-man-utd-2-1-20261214",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "Premier League",
+  "date": "13 Dec",
+  "score": "Crystal Palace 2-1 Man Utd",
+  "upset": true,
+  "slots": {"big_club": "Man Utd", "small_team": "Crystal Palace"},
+  "hook": 0,
+  "hook_ml": "ലീഗിൽ ഏറ്റവും താഴെയുള്ള ക്രിസ്റ്റൽ പാലസിനോട് മാൻ യുണൈറ്റഡ് 2-1ന് തോറ്റു.",
+  "beats": [
+    {"card": "Mateta · 35' & 59'", "text": "Jean-Philippe Mateta scored twice for Palace, and Darío Osorio set up both goals.", "ml": "ഴാൻ-ഫിലിപ്പ് മാറ്റെറ്റ രണ്ട് ഗോൾ നേടി. രണ്ടിനും വഴിയൊരുക്കിയത് ഡാരിയോ ഒസോറിയോ."},
+    {"card": "Mbeumo · 81'", "text": "Bryan Mbeumo pulled one back from a Marcus Rashford pass, but it came too late.", "ml": "81-ആം മിനിറ്റിൽ റാഷ്ഫോർഡിന്റെ പാസിൽ എംബ്യൂമോ ഒരു ഗോൾ മടക്കി. പക്ഷേ വൈകിപ്പോയി."},
+    {"card": "19th · 11 points", "text": "United stay in the relegation zone in 19th, level on 11 points with bottom side Palace.", "ml": "യുണൈറ്റഡ് 19-ആം സ്ഥാനത്ത് തന്നെ. താഴെയുള്ള പാലസിനും യുണൈറ്റഡിനും 11 പോയിന്റ് വീതം."}
+  ],
+  "question": "CAN POCHETTINO SAVE UNITED?",
+  "question_ml": "പോച്ചെറ്റിനോയ്ക്ക് യുണൈറ്റഡിനെ രക്ഷിക്കാനാകുമോ?",
+  "caption": {
+    "en": "Embarrassed again: bottom club Crystal Palace beat Man Utd 2-1 at Selhurst Park.\nMateta scored twice, Mbeumo's late goal was not enough, and United stay 19th on 11 points. Can Pochettino save United?",
+    "ml": "താഴെയുള്ള പാലസിനോട് 2-1ന് തോറ്റ് യുണൈറ്റഡ് ഇപ്പോഴും തരംതാഴ്ത്തൽ മേഖലയിൽ.",
+    "hi": "सबसे नीचे की टीम क्रिस्टल पैलेस ने मैन यूनाइटेड को 2-1 से हराया।",
+    "bn": "তলানির ক্রিস্টাল প্যালেস ২-১ গোলে হারাল ম্যান ইউনাইটেডকে।",
+    "search": "crystal palace man utd 2-1 mateta mbeumo pochettino relegation premier league"
+  },
+  "hashtags": ["#ManUtd", "#PremierLeague", "#CrystalPalace"],
+  "sources": [
+    "https://www.espn.com.au/football/report/_/gameId/401879207",
+    "https://abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318",
+    "https://www.beinsports.com/en-mena/football/premier-league/articles-video/crystal-palace-vs-manchester-united-match-highlights-2026-12-14",
+    "https://sports.yahoo.com/soccer/articles/defensive-shambles-missed-chances-man-233211747.html"
+  ]
+}
