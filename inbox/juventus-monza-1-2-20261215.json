@@ -1,0 +1,34 @@
+{
+  "id": "juventus-monza-1-2-20261215",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "Serie A",
+  "date": "14 Dec",
+  "score": "Juventus 1-2 Monza",
+  "upset": true,
+  "slots": {"big_club": "Juventus", "small_team": "Monza"},
+  "hook": 1,
+  "hook_ml": "സ്വന്തം ഗ്രൗണ്ടിൽ യുവന്റസിനെ മോൺസ വീഴ്ത്തി.",
+  "beats": [
+    {"card": "Turin · Monday night", "text": "Juventus lost 1-2 to Monza at the Allianz Stadium in Serie A.", "ml": "അലിയൻസ് സ്റ്റേഡിയത്തിൽ യുവന്റസ് 1-2ന് തോറ്റു."},
+    {"card": "7th vs 14th", "text": "Before kickoff Juve were 7th on 24 points. Monza were 14th on 13.", "ml": "കളിക്ക് മുമ്പ് യുവന്റസ് ഏഴാമത്, മോൺസ പതിനാലാമത്."},
+    {"card": "1-0 up at half-time", "text": "Nick Woltemade put Juve ahead in the first half.", "ml": "ആദ്യ പകുതിയിൽ വോൾട്ടെമാഡെ യുവന്റസിനെ മുന്നിലെത്തിച്ചു."},
+    {"card": "Two late goals", "text": "Monza scored twice in the last 15 minutes. The winner was a Federico Gatti own goal.", "ml": "അവസാന 15 മിനിറ്റിൽ മോൺസയ്ക്ക് രണ്ട് ഗോൾ. വിജയഗോൾ ഗാട്ടിയുടെ സെൽഫ് ഗോൾ."}
+  ],
+  "question": "SPALLETTI'S FAULT?",
+  "question_ml": "ഇത് സ്പാലെറ്റിയുടെ പിഴവോ?",
+  "caption": {
+    "en": "Juventus were 1-0 up at home and still lost to Monza.\nMonza started the night 14th, Juve 7th. Two late goals, the winner an own goal by Gatti. Who takes the blame for this one?",
+    "ml": "സ്വന്തം ഗ്രൗണ്ടിൽ യുവന്റസ് മോൺസയോട് 1-2ന് തോറ്റു.",
+    "hi": "घर पर युवेंटस मोंज़ा से 1-2 से हार गया।",
+    "bn": "ঘরের মাঠে মনজার কাছে ১-২ গোলে হারল জুভেন্টাস।",
+    "search": "juventus monza 1-2 serie a gatti own goal woltemade spalletti"
+  },
+  "hashtags": ["#Juventus", "#SerieA", "#Monza"],
+  "sources": [
+    "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse/",
+    "https://www.sportinglife.com/football/fixtures-results/yesterday",
+    "https://www.livesoccertv.com/schedules/2026-12-14/",
+    "https://www.virgilio.it/sport/dirette/live/serie-a/14-12-2026/juventus-monza/2638266/"
+  ]
+}
