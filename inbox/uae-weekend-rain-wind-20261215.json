@@ -1,0 +1,29 @@
+{
+  "id": "uae-weekend-rain-wind-20261215",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "15 Dec",
+  "headline_card": ["RAIN CHANCE FRIDAY", "WINDS UP TO 50KM/H"],
+  "hook_ml": "വെള്ളിയാഴ്ച മഴയ്ക്ക് സാധ്യത. ശനിയാഴ്ച തണുപ്പ് കൂടും.",
+  "beats": [
+    {"card": "Fri 18 Dec · rain chance", "text": "Rain is possible on Friday over islands and some coastal, northern and eastern areas, the NCM says.", "ml": "വെള്ളിയാഴ്ച ദ്വീപുകളിലും തീരദേശ, വടക്കൻ, കിഴക്കൻ മേഖലകളിലും മഴ പെയ്യാം."},
+    {"card": "Sat 19 Dec · 50 km/h wind", "text": "Northwesterly winds could reach 50 km/h on Saturday, blowing dust and sand inland.", "ml": "ശനിയാഴ്ച കാറ്റ് മണിക്കൂറിൽ 50 കി.മീ വരെ. ഉൾപ്രദേശങ്ങളിൽ പൊടിക്കാറ്റ്."},
+    {"card": "Sea · rough to very rough", "text": "The Arabian Gulf may be rough to very rough on Friday and Saturday, with the Oman Sea rough.", "ml": "വെള്ളി, ശനി ദിവസങ്ങളിൽ അറേബ്യൻ ഗൾഫ് പ്രക്ഷുബ്ധമാകും."},
+    {"card": "Saturday · colder", "text": "Temperatures start falling on Friday, with a further big drop expected on Saturday.", "ml": "വെള്ളിയാഴ്ച മുതൽ താപനില കുറയും. ശനിയാഴ്ച നല്ല തണുപ്പ്."}
+  ],
+  "question": "READY FOR THE COLD?",
+  "question_ml": "തണുപ്പിന് റെഡിയാണോ?",
+  "caption": {
+    "en": "Rain, 50 km/h winds and a sharp cold drop are on the way this weekend.\nThe NCM says rain is possible on Friday over islands and some coastal, northern and eastern areas, with dust inland and rough seas on Friday and Saturday. Got weekend plans outdoors?",
+    "ml": "വെള്ളിയാഴ്ച മഴ, ശനിയാഴ്ച ശക്തമായ കാറ്റും തണുപ്പും.",
+    "hi": "शुक्रवार को बारिश की संभावना, शनिवार को तेज हवा और ठंड।",
+    "bn": "শুক্রবার বৃষ্টির সম্ভাবনা, শনিবার জোরালো বাতাস আর ঠান্ডা।",
+    "search": "uae weather rain weekend wind ncm forecast"
+  },
+  "hashtags": ["#UAEWeather", "#UAERain", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/weather/uae-weather-rain-strong-winds-and-significant-temperature-drop-expected-this-weekend-1.500784013",
+    "https://www.dubaistandard.com/uae-weather-weekend-forecast-warns-of-rain-gusty-winds-and-sharp-temperature-drop/"
+  ]
+}
