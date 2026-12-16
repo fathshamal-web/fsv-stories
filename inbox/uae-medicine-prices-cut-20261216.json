@@ -1,0 +1,29 @@
+{
+  "id": "uae-medicine-prices-cut-20261216",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "16 Dec",
+  "headline_card": ["97 MEDICINES", "UP TO 67% CHEAPER"],
+  "hook_ml": "യുഎഇയിൽ 97 മരുന്നുകളുടെ വില 67 ശതമാനം വരെ കുറച്ചു.",
+  "beats": [
+    {"card": "97 medicines · up to 67% off", "text": "The Emirates Drug Establishment has lowered the prices of 97 medicines in the UAE, by up to 67 per cent.", "ml": "എമിറേറ്റ്സ് ഡ്രഗ് എസ്റ്റാബ്ലിഷ്മെന്റ് 97 മരുന്നുകളുടെ വില കുറച്ചു."},
+    {"card": "13 cheaper since 20 Nov", "text": "Lower prices for 13 of these products already apply from 20 November 2026.", "ml": "13 മരുന്നുകൾക്ക് നവംബർ 20 മുതൽ പുതിയ വില നിലവിലുണ്ട്."},
+    {"card": "84 more from 20 May 2027", "text": "The other 84 products move to their new, lower prices on 20 May 2027.", "ml": "ബാക്കി 84 മരുന്നുകൾക്ക് 2027 മേയ് 20 മുതൽ വില കുറയും."},
+    {"card": "Cancer, MS, hepatitis", "text": "The list covers medicines for cancer, multiple sclerosis, viral hepatitis, mental health and other long-term illnesses.", "ml": "കാൻസർ, മൾട്ടിപ്പിൾ സ്ക്ലിറോസിസ്, ഹെപ്പറ്റൈറ്റിസ് തുടങ്ങിയ രോഗങ്ങൾക്കുള്ള മരുന്നുകൾ."}
+  ],
+  "question": "DO YOU BUY THESE?",
+  "question_ml": "നിങ്ങൾ ഈ മരുന്നുകൾ വാങ്ങാറുണ്ടോ?",
+  "caption": {
+    "en": "Medicine prices in the UAE just dropped by up to 67%.\nThe Emirates Drug Establishment cut the prices of 97 products: 13 are cheaper from 20 November 2026 and 84 more from 20 May 2027. They include medicines for cancer, multiple sclerosis and hepatitis. Will this help your family?",
+    "ml": "യുഎഇയിൽ 97 മരുന്നുകളുടെ വില 67 ശതമാനം വരെ കുറഞ്ഞു.",
+    "hi": "यूएई में 97 दवाओं के दाम 67 प्रतिशत तक घटाए गए।",
+    "bn": "আমিরাতে ৯৭টি ওষুধের দাম ৬৭ শতাংশ পর্যন্ত কমানো হলো।",
+    "search": "uae medicine price cut 97 medicines emirates drug establishment"
+  },
+  "hashtags": ["#UAE", "#UAENews", "#Pharmacy"],
+  "sources": [
+    "https://gulfnews.com/uae/health/uae-reduces-prices-of-97-pharmaceutical-products-by-up-to-67-per-cent-1.500786014",
+    "https://www.emirates247.com/uae/uae-cuts-prices-of-97-medicines-by-up-to-6734/8894"
+  ]
+}
