@@ -1,0 +1,33 @@
+{
+  "id": "antequera-villarreal-copa-20261216",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "Copa del Rey",
+  "date": "15 Dec",
+  "score": "Antequera 1-1 Villarreal (4-2 pens)",
+  "upset": true,
+  "slots": {"big_club": "Villarreal", "small_team": "Antequera"},
+  "hook": 1,
+  "hook_ml": "മൂന്നാം ഡിവിഷൻ ടീം ആന്റെക്വേര വിയ്യാറയലിനെ കപ്പിൽ നിന്ന് പുറത്താക്കി.",
+  "beats": [
+    {"card": "Third tier vs La Liga", "text": "Antequera play in Spain's third tier, Primera Federación. They knocked Villarreal out of the Copa del Rey.", "ml": "സ്പെയിനിലെ മൂന്നാം ഡിവിഷൻ ടീമാണ് ആന്റെക്വേര."},
+    {"card": "1-1 after 120 minutes", "text": "Gerard Moreno scored for Villarreal on 20 minutes. Adrià Gené equalised in the second half.", "ml": "ജെറാർഡ് മൊറേനോയുടെ ഗോളിന് അഡ്രിയ ജെനെ മറുപടി നൽകി."},
+    {"card": "Fer Pérez · 2 penalty saves", "text": "Keeper Fer Pérez saved a penalty in normal time, then stopped Alberto Moleiro in the shootout.", "ml": "ഗോളി ഫെർ പെരെസ് രണ്ട് പെനാൽറ്റി തടഞ്ഞു."},
+    {"card": "4-2 on penalties", "text": "Antequera won the shootout 4-2 and reach the last 16. They also beat La Liga side Levante in the last round.", "ml": "ഷൂട്ടൗട്ടിൽ 4-2. ആന്റെക്വേര പ്രീ ക്വാർട്ടറിൽ."}
+  ],
+  "question": "BIGGEST COPA SHOCK?",
+  "question_ml": "ഈ സീസണിലെ ഏറ്റവും വലിയ ഞെട്ടലോ?",
+  "caption": {
+    "en": "A third tier team just knocked Villarreal out of the Copa del Rey.\nAntequera drew 1-1 after extra time and won 4-2 on penalties, with keeper Fer Pérez saving two spot kicks. They already beat Levante in the last round. Can they go all the way to the quarter-finals?",
+    "ml": "മൂന്നാം ഡിവിഷൻ ടീം ആന്റെക്വേര പെനാൽറ്റിയിൽ വിയ്യാറയലിനെ വീഴ്ത്തി.",
+    "hi": "तीसरी डिवीजन की टीम एंटेकेरा ने पेनल्टी में विलारियल को कप से बाहर किया।",
+    "bn": "তৃতীয় বিভাগের দল আন্তেকেরা পেনাল্টিতে ভিয়ারিয়ালকে কাপ থেকে ছিটকে দিল।",
+    "search": "antequera villarreal copa del rey penalties fer perez upset"
+  },
+  "hashtags": ["#Villarreal", "#CopaDelRey", "#Antequera"],
+  "sources": [
+    "https://villarrealcf.es/es/cronica-antequera-copa-rey-dieciseisavos-2627/",
+    "https://www.elespanol.com/malaga/deporte/20261216/gesta-antequera-carga-villarreal-penaltis-pasa-octavos-copa-rey/1003744496403_0.html",
+    "https://unitel.bo/noticias/agencias/1-1-4-2-un-antequera-heroico-echa-al-villarreal-parandole-dos-penaltis-NG25547947"
+  ]
+}
