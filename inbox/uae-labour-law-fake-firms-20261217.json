@@ -1,0 +1,30 @@
+{
+  "id": "uae-labour-law-fake-firms-20261217",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "17 Dec",
+  "headline_card": ["NEW LABOUR LAW", "DH1 MILLION FINE", "FOR FAKE FIRMS"],
+  "hook_ml": "യുഎഇ തൊഴിൽ നിയമത്തിൽ മാറ്റം. വ്യാജ കമ്പനികൾക്ക് 10 ലക്ഷം ദിർഹം വരെ പിഴ.",
+  "beats": [
+    {"card": "Dh200,000 to Dh1 million", "text": "Anyone who sets up, runs or uses a fake firm to get around labour law faces a fine of Dh200,000 to Dh1 million.", "ml": "നിയമം മറികടക്കാൻ വ്യാജ കമ്പനി തുടങ്ങുകയോ നടത്തുകയോ ഉപയോഗിക്കുകയോ ചെയ്താൽ 2 ലക്ഷം മുതൽ 10 ലക്ഷം ദിർഹം വരെ പിഴ."},
+    {"card": "Licensed, but no real work", "text": "A fake firm means one that holds a licence but does no actual business. The company itself faces the same fine.", "ml": "ലൈസൻസ് ഉണ്ടെങ്കിലും ഒരു ബിസിനസും ചെയ്യാത്ത കമ്പനികൾ. കമ്പനിക്കും അതേ പിഴ."},
+    {"card": "Forced labour victims", "text": "Workers who face forced labour or exploitation get stronger legal protection for their wages and dues.", "ml": "നിർബന്ധിത ജോലിക്കും ചൂഷണത്തിനും ഇരയാകുന്ന തൊഴിലാളികളുടെ ശമ്പളവും അവകാശങ്ങളും കൂടുതൽ സംരക്ഷിക്കും."},
+    {"card": "More maternity leave?", "text": "The Cabinet can now grant extra maternity leave on top of the current 60 days.", "ml": "നിലവിലെ 60 ദിവസത്തിന് പുറമേ കൂടുതൽ പ്രസവാവധി നൽകാൻ കാബിനറ്റിന് അധികാരം."}
+  ],
+  "question": "WILL THIS STOP VISA SCAMS?",
+  "question_ml": "ഇത് വിസ തട്ടിപ്പുകൾ കുറയ്ക്കുമോ?",
+  "caption": {
+    "en": "The UAE has changed its labour law, and fake firms now face fines of up to Dh1 million.\nA new federal decree-law sets fines of Dh200,000 to Dh1 million for anyone who sets up, runs or uses a licensed company that does no real business to get around labour rules. It also strengthens protection for workers facing forced labour and lets the Cabinet add maternity leave beyond 60 days. Will this stop visa scams?",
+    "ml": "യുഎഇയിൽ വ്യാജ കമ്പനികൾക്ക് 10 ലക്ഷം ദിർഹം വരെ പിഴ.",
+    "hi": "यूएई में फर्जी कंपनियों पर 10 लाख दिरहम तक का जुर्माना।",
+    "bn": "আমিরাতে ভুয়া কোম্পানির জন্য ১০ লাখ দিরহাম পর্যন্ত জরিমানা।",
+    "search": "uae labour law amendment fake companies fine dh1 million december 2026"
+  },
+  "hashtags": ["#UAE", "#UAENews", "#LabourLaw"],
+  "sources": [
+    "https://www.thenationalnews.com/news/uae/2026/12/17/labour-law-change-boosts-workers-rights-and-introduces-fines-for-fake-firms/",
+    "https://gulfnews.com/uae/government/uae-amends-labour-law-introduces-fines-of-up-to-dh1-million-for-fictitious-establishments-1.500787091",
+    "https://gulfbusiness.com/en/2026/uae/uae-introduces-fines-of-up-to-dhs1m-for-fictitious-companies-under-amended-labour-law/"
+  ]
+}
