@@ -1,0 +1,32 @@
+{
+  "id": "ronaldo-991-al-nassr-top-20261217",
+  "type": "local_identity",
+  "breaking": false,
+  "league": "Saudi Pro League",
+  "date": "16 Dec",
+  "score": "Al Fayha 2-4 Al Nassr",
+  "slots": {"club": "Al Nassr"},
+  "hook": 2,
+  "hook_ml": "റൊണാൾഡോയ്ക്ക് രണ്ട് ഗോൾ. ഇനി 1000 ഗോളിലേക്ക് വെറും 9 എണ്ണം.",
+  "beats": [
+    {"card": "Al Fayha 2-4 Al Nassr", "text": "Al Nassr won 4-2 away at Al Fayha. Simakan and Samu Costa gave them a 2-0 lead before half-time.", "ml": "അൽ ഫയ്ഹയെ 4-2ന് തോൽപ്പിച്ച് അൽ നസർ."},
+    {"card": "Ronaldo · 66' and 82'", "text": "Ronaldo headed in a Nawaf Boushal cross, confirmed after a VAR check, then scored a rebound late on.", "ml": "ഒരു ഹെഡർ ഗോൾ, പിന്നെ ഒരു റീബൗണ്ട് ഫിനിഷ്. റൊണാൾഡോയ്ക്ക് ഇരട്ട ഗോൾ."},
+    {"card": "991 goals · 9 to go", "text": "That reportedly takes him to 991 career goals, nine short of 1,000. Opta disputes one October goal.", "ml": "കരിയറിൽ 991 ഗോൾ. ആയിരത്തിലേക്ക് ഇനി 9 ഗോൾ മാത്രം."},
+    {"card": "Top on 40 points", "text": "Al Nassr lead the Saudi Pro League on 40 points, three ahead of Al Hilal, who have games in hand.", "ml": "40 പോയിന്റുമായി അൽ നസർ ലീഗിൽ ഒന്നാമത്."}
+  ],
+  "question": "1000 BEFORE MARCH?",
+  "question_ml": "മാർച്ചിന് മുമ്പ് റൊണാൾഡോ 1000 തികയ്ക്കുമോ?",
+  "caption": {
+    "en": "Ronaldo is now just 9 goals away from 1,000.\nHe scored twice as Al Nassr won 4-2 at Al Fayha: a header from Nawaf Boushal's cross and a late rebound. Al Nassr go top of the Saudi Pro League on 40 points. When will he hit 1,000?",
+    "ml": "റൊണാൾഡോ 991 ഗോളിൽ. ആയിരത്തിലേക്ക് ഇനി 9 ഗോൾ മാത്രം.",
+    "hi": "रोनाल्डो के 991 गोल, 1000 से बस 9 गोल दूर।",
+    "bn": "রোনালদোর ৯৯১ গোল, ১০০০ থেকে মাত্র ৯ গোল দূরে।",
+    "search": "ronaldo 1000 goals al nassr al fayha 4-2 brace saudi pro league"
+  },
+  "hashtags": ["#Ronaldo", "#AlNassr", "#SaudiProLeague"],
+  "sources": [
+    "https://www.espn.com/soccer/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league",
+    "https://gulfnews.com/sport/football/ronaldo-brace-fires-al-nassr-to-4-2-win-over-al-fayha-tops-saudi-pro-league-1.500786727",
+    "https://khelnow.com/football/al-fayha-al-nassr-key-takeaways-saudi-pro-league-202612"
+  ]
+}
