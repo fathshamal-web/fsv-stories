@@ -1,0 +1,29 @@
+{
+  "id": "dubai-speed-buffer-scrapped-20261217",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "17 Dec",
+  "headline_card": ["DUBAI DROPS", "20KMPH BUFFER", "FROM 1 MARCH"],
+  "hook_ml": "ദുബായിൽ 20 കി.മീ സ്പീഡ് ബഫർ ഇനി ഇല്ല. മാർച്ച് 1 മുതൽ ബോർഡിലെ വേഗപരിധി കടന്നാൽ പിഴ വരാം.",
+  "beats": [
+    {"card": "No buffer from 1 March 2027", "text": "Dubai's RTA says drivers must keep to the speed on the road signs from 1 March 2027. The 20km/h buffer goes.", "ml": "2027 മാർച്ച് 1 മുതൽ ബോർഡിലെ വേഗപരിധി തന്നെ പാലിക്കണം. 20 കി.മീ ഇളവ് ഇല്ല."},
+    {"card": "Delivery bikes · 100km/h", "text": "Delivery motorcycles will be capped at 100km/h, and buses and heavy vehicles at 80km/h.", "ml": "ഡെലിവറി ബൈക്കുകൾക്ക് പരമാവധി 100 കി.മീ, ബസുകൾക്കും ഹെവി വാഹനങ്ങൾക്കും 80 കി.മീ."},
+    {"card": "School zones · 30km/h", "text": "Speed limits near schools will be set at 30km/h across Dubai.", "ml": "സ്കൂളുകൾക്ക് സമീപം വേഗപരിധി 30 കി.മീ ആയിരിക്കും."},
+    {"card": "Abu Dhabi did it in 2018", "text": "Abu Dhabi removed its own buffer in 2018. The RTA expects 5% fewer road deaths in Dubai.", "ml": "അബുദാബി 2018ൽ തന്നെ ഈ ഇളവ് ഒഴിവാക്കിയിരുന്നു."}
+  ],
+  "question": "GOOD MOVE OR TOO STRICT?",
+  "question_ml": "ഈ തീരുമാനം നല്ലതാണോ, അതോ കടുപ്പമാണോ?",
+  "caption": {
+    "en": "Dubai is scrapping its 20km/h speed buffer.\nFrom 1 March 2027, the RTA says drivers must stick to the limit on the road signs. Delivery bikes will be capped at 100km/h, buses and heavy vehicles at 80km/h, and school zones at 30km/h. Good move or too strict?",
+    "ml": "ദുബായിൽ മാർച്ച് 1 മുതൽ 20 കി.മീ സ്പീഡ് ബഫർ ഇല്ല.",
+    "hi": "दुबई में 1 मार्च से 20 किमी/घंटा की स्पीड छूट खत्म होगी।",
+    "bn": "দুবাইয়ে ১ মার্চ থেকে ২০ কিমি গতির ছাড় আর থাকবে না।",
+    "search": "dubai speed buffer removed 20kmph march 2027 rta speed limit"
+  },
+  "hashtags": ["#Dubai", "#UAENews", "#RTA"],
+  "sources": [
+    "https://gulfnews.com/uae/transport/dubai-to-scrap-20kmph-speed-limit-buffer-from-march-1-1.500787141",
+    "https://www.thenationalnews.com/news/uae/2026/12/17/dubais-20kph-speed-buffer-to-be-removed-from-march-1/"
+  ]
+}
