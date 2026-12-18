@@ -1,0 +1,29 @@
+{
+  "id": "uae-victims-data-law-20261218",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "18 Dec",
+  "headline_card": ["NEW UAE LAW", "VICTIMS' DATA", "NOW PROTECTED"],
+  "hook_ml": "യുഎഇ ക്രിമിനൽ നടപടി നിയമത്തിൽ മാറ്റം. ഇരകളുടെ വിവരങ്ങൾക്ക് കൂടുതൽ സംരക്ഷണം.",
+  "beats": [
+    {"card": "All crimes · data private", "text": "The UAE has amended its Criminal Procedure Law. Victims' personal data must now be kept private in every crime.", "ml": "എല്ലാ കേസുകളിലും ഇരകളുടെ വ്യക്തിഗത വിവരങ്ങൾ ഇനി രഹസ്യമായി സൂക്ഷിക്കണം."},
+    {"card": "Before · AG list only", "text": "Until now, this protection covered only offences picked out by a decision of the Attorney General.", "ml": "ഇതുവരെ അറ്റോർണി ജനറൽ തീരുമാനിച്ച കുറ്റങ്ങൾക്ക് മാത്രമായിരുന്നു ഈ സംരക്ഷണം."},
+    {"card": "Seized items · 30 days", "text": "If it is unclear who should get seized property back, prosecutors can now decide within 30 days.", "ml": "പിടിച്ചെടുത്ത സാധനങ്ങൾ ആർക്ക് തിരികെ നൽകണമെന്ന് 30 ദിവസത്തിനകം തീരുമാനിക്കാം."},
+    {"card": "Unclaimed · auction", "text": "Seized items nobody claims can be sold at a public or online auction, with data on devices protected.", "ml": "ആരും അവകാശപ്പെടാത്ത സാധനങ്ങൾ പൊതു അല്ലെങ്കിൽ ഓൺലൈൻ ലേലത്തിൽ വിൽക്കാം."}
+  ],
+  "question": "GOOD CHANGE FOR VICTIMS?",
+  "question_ml": "ഇരകൾക്ക് ഇത് നല്ല മാറ്റമാണോ?",
+  "caption": {
+    "en": "New UAE law: victims' personal data is now protected in every criminal case.\nThe amended Criminal Procedure Law also gives prosecutors 30 days to decide who gets seized property back, and lets unclaimed items go to public or online auction. Is this the right move?",
+    "ml": "യുഎഇയിൽ എല്ലാ ക്രിമിനൽ കേസുകളിലും ഇരകളുടെ വിവരങ്ങൾ ഇനി രഹസ്യം.",
+    "hi": "यूएई में अब हर आपराधिक मामले में पीड़ितों का निजी डेटा सुरक्षित रहेगा।",
+    "bn": "আমিরাতে এখন প্রতিটি অপরাধের মামলায় ভুক্তভোগীর ব্যক্তিগত তথ্য গোপন থাকবে।",
+    "search": "uae criminal procedure law amendment victims data privacy seized items auction"
+  },
+  "hashtags": ["#UAE", "#UAELaw", "#UAENews"],
+  "sources": [
+    "https://www.thenationalnews.com/news/uae/2026/12/18/uae-expands-protection-for-personal-data-of-victims-of-crime-under-updated-law/",
+    "https://gulfnews.com/uae/government/uae-amends-criminal-procedure-law-to-expand-victims-rights-and-revise-appeal-rules-1.500788312"
+  ]
+}
