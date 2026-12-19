@@ -1,0 +1,29 @@
+{
+  "id": "uae-rain-rough-seas-wed-20261219",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "19 Dec",
+  "headline_card": ["RAIN CHANCE", "UNTIL WEDNESDAY", "ROUGH SEAS"],
+  "hook_ml": "ബുധനാഴ്ച വരെ മഴയ്ക്ക് സാധ്യത. തിങ്കൾ വരെ കടൽ പ്രക്ഷുബ്ധം.",
+  "beats": [
+    {"card": "Sun 20 Dec · light rain", "text": "Light rain is possible on Sunday over islands and some coastal and northern areas, with winds up to 50 km/h at sea.", "ml": "ഞായറാഴ്ച ദ്വീപുകളിലും തീരദേശ, വടക്കൻ മേഖലകളിലും ചെറിയ മഴ പെയ്യാം."},
+    {"card": "Sea rough until Monday", "text": "The Arabian Gulf stays rough to very rough on Sunday. NCM urges care on the coast and in the Northern Emirates.", "ml": "തിങ്കൾ വരെ കടൽ പ്രക്ഷുബ്ധം. തീരത്തും വടക്കൻ എമിറേറ്റുകളിലും ശ്രദ്ധിക്കുക."},
+    {"card": "Tue-Wed · western areas", "text": "Light rain may reach western areas and islands on Tuesday and Wednesday, including Abu Dhabi on Wednesday.", "ml": "ചൊവ്വ, ബുധൻ ദിവസങ്ങളിൽ അബുദാബി ഉൾപ്പെടെ പടിഞ്ഞാറൻ മേഖലകളിൽ മഴ സാധ്യത."},
+    {"card": "Jebel Jais · 9.4°C", "text": "Jebel Jais in Ras Al Khaimah dropped to 9.4°C on Saturday morning. Mountain areas range from 10 to 17°C.", "ml": "ശനിയാഴ്ച രാവിലെ ജബൽ ജൈസിൽ 9.4 ഡിഗ്രി സെൽഷ്യസ്."}
+  ],
+  "question": "UMBRELLA OR NOT?",
+  "question_ml": "കുട എടുക്കണോ വേണ്ടയോ?",
+  "caption": {
+    "en": "Rain chances stay in the UAE forecast until Wednesday.\nThe NCM expects light rain over islands, coastal and northern areas on Sunday, then western areas including Abu Dhabi on Tuesday and Wednesday. Seas stay rough until Monday and Jebel Jais fell to 9.4°C on Saturday. Will it rain where you live?",
+    "ml": "ബുധനാഴ്ച വരെ യുഎഇയിൽ മഴ സാധ്യത, തിങ്കൾ വരെ കടൽ പ്രക്ഷുബ്ധം.",
+    "hi": "यूएई में बुधवार तक बारिश की संभावना, सोमवार तक समुद्र अशांत।",
+    "bn": "ইউএইতে বুধবার পর্যন্ত বৃষ্টির সম্ভাবনা, সোমবার পর্যন্ত সমুদ্র উত্তাল।",
+    "search": "uae weather rain this week abu dhabi rough sea ncm jebel jais"
+  },
+  "hashtags": ["#UAEWeather", "#UAERain", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-10c-rain-and-60kmh-winds-forecast-1.500789289",
+    "https://www.thenationalnews.com/news/uae/2026/12/19/uae-weather-warning-over-40kph-winds-with-rain-expected-in-abu-dhabi-next-week/"
+  ]
+}
