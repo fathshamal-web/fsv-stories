@@ -1,0 +1,33 @@
+{
+  "id": "man-utd-bottom-christmas-20261220",
+  "type": "hidden_reason",
+  "breaking": false,
+  "league": "Premier League",
+  "date": "20 Dec",
+  "score": "Arsenal 3-2 Man Utd",
+  "slots": {"club": "Man Utd"},
+  "hook": 0,
+  "hook_ml": "ക്രിസ്മസിന് മാൻ യുണൈറ്റഡ് ടേബിളിൽ ഏറ്റവും താഴെ. 1936-ന് ശേഷം ആദ്യം.",
+  "beats": [
+    {"card": "Bottom since 1936", "text": "United will sit last in the Premier League on Christmas Day for the first time since 1936.", "ml": "1936-ന് ശേഷം ആദ്യമായി ക്രിസ്മസിന് യുണൈറ്റഡ് ഏറ്റവും അവസാനം."},
+    {"card": "11 points from 16 games", "text": "The defeat at the Emirates leaves United on 11 points after 16 league games.", "ml": "16 കളികളിൽ നിന്ന് വെറും 11 പോയിന്റ്."},
+    {"card": "Fernandes scored twice", "text": "Bruno Fernandes hit a penalty and a second goal, but Arsenal held on to stay six points clear of Man City.", "ml": "ബ്രൂണോ രണ്ട് ഗോൾ അടിച്ചു. എന്നിട്ടും ആഴ്സണൽ ജയിച്ചു, സിറ്റിയേക്കാൾ ആറ് പോയിന്റ് മുന്നിൽ."},
+    {"card": "Only 4 of 34 survived", "text": "Only four of the 34 Premier League sides bottom at Christmas have stayed up.", "ml": "ക്രിസ്മസിന് അവസാനം നിന്ന 34 ടീമുകളിൽ രക്ഷപ്പെട്ടത് നാലെണ്ണം മാത്രം."}
+  ],
+  "question": "CAN UNITED STAY UP?",
+  "question_ml": "യുണൈറ്റഡ് രക്ഷപ്പെടുമോ?",
+  "caption": {
+    "en": "Man Utd will be bottom of the Premier League on Christmas Day for the first time since 1936.\nArsenal won 3-2 at the Emirates despite two goals from Bruno Fernandes. United have 11 points from 16 games, and only four of 34 sides bottom at Christmas have avoided relegation. Can United stay up?",
+    "ml": "ആഴ്സണലിനോട് 3-2 തോറ്റു, ക്രിസ്മസിന് മാൻ യുണൈറ്റഡ് ഏറ്റവും താഴെ.",
+    "hi": "आर्सेनल से 3-2 हार, क्रिसमस पर मैन यूनाइटेड तालिका में सबसे नीचे।",
+    "bn": "আর্সেনালের কাছে ৩-২ হার, বড়দিনে ম্যান ইউনাইটেড টেবিলের তলানিতে।",
+    "search": "arsenal man utd 3-2 man united bottom of premier league christmas relegation"
+  },
+  "hashtags": ["#ManUtd", "#Arsenal", "#PremierLeague"],
+  "sources": [
+    "https://theanalyst.com/articles/arsenal-vs-man-utd-stats-premier-league-12-2026",
+    "https://www.flashscore.co.uk/news/arsenal-survive-to-leave-man-utd-bottom-of-premier-league-for-christmas/2X4wmYvh/",
+    "https://sports.yahoo.com/soccer/articles/man-utd-slump-bottom-premier-183035891.html",
+    "https://www.goal.com/en/news/battling-manchester-united-lose-to-arsenal-and-head-into-christmas-bottom-of-the-table/bltd952cb0dfbfca69f"
+  ]
+}
