@@ -1,0 +1,31 @@
+{
+  "id": "sharjah-bus-truck-crash-20261221",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "21 Dec",
+  "headline_card": ["12 KILLED", "SHARJAH BUS CRASH", "EMIRATES ROAD"],
+  "hook_ml": "ഷാർജയിൽ ട്രക്കും ബസും കൂട്ടിയിടിച്ച് 12 പേർ മരിച്ചു.",
+  "beats": [
+    {"card": "12 dead, 31 injured", "text": "Sharjah Police say 12 people died and 31 were hurt when a truck and a bus collided early on Monday.", "ml": "12 പേർ മരിച്ചു, 31 പേർക്ക് പരിക്ക് എന്ന് ഷാർജ പോലീസ്."},
+    {"card": "Emirates Road, near 5am", "text": "The crash was reported shortly after 5am on Emirates Road, at the seventh intersection towards Dubai.", "ml": "രാവിലെ 5 മണിക്ക് ശേഷം, ദുബായിലേക്കുള്ള എമിറേറ്റ്സ് റോഡിൽ ഏഴാം ഇന്റർസെക്ഷനിൽ."},
+    {"card": "Truck veered into bus", "text": "Initial police findings say the truck swerved and hit the bus, which overturned. 11 of the injured are serious.", "ml": "ട്രക്ക് വെട്ടിത്തിരിഞ്ഞ് ബസിൽ ഇടിച്ചു, ബസ് മറിഞ്ഞു. 11 പേരുടെ നില ഗുരുതരം."},
+    {"card": "Road reopened by 11.30am", "text": "Traffic was back to normal by 11.30am. Police urge lane discipline and ask people not to film or share crash clips.", "ml": "ലെയിൻ പാലിക്കുക, അപകട വീഡിയോ എടുക്കുകയോ ഷെയർ ചെയ്യുകയോ ചെയ്യരുത് എന്ന് പോലീസ്."}
+  ],
+  "question": "DRIVE SAFE. STAY IN LANE.",
+  "question_ml": "സൂക്ഷിച്ച് വണ്ടി ഓടിക്കൂ, ലെയിൻ പാലിക്കൂ.",
+  "caption": {
+    "en": "12 people were killed and 31 injured when a truck and a bus collided on Emirates Road in Sharjah on Monday morning.\nSharjah Police say initial findings show the truck swerved and hit the bus, which overturned. 11 of the injured are in serious condition. Traffic returned to normal by 11.30am, and police are urging drivers to keep to their lanes and not to film or share crash videos. Our thoughts are with the families. What would make our highways safer?",
+    "ml": "ഷാർജ എമിറേറ്റ്സ് റോഡിൽ ട്രക്കും ബസും കൂട്ടിയിടിച്ച് 12 പേർ മരിച്ചു, 31 പേർക്ക് പരിക്ക്.",
+    "hi": "शारजाह के एमिरेट्स रोड पर ट्रक और बस की टक्कर में 12 लोगों की मौत, 31 घायल।",
+    "bn": "শারজাহর এমিরেটস রোডে ট্রাক ও বাসের সংঘর্ষে ১২ জন নিহত, ৩১ জন আহত।",
+    "search": "sharjah bus truck crash emirates road 12 killed 31 injured accident today"
+  },
+  "hashtags": ["#Sharjah", "#UAENews", "#RoadSafety"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/12-dead-31-injured-in-sharjah-truck-bus-collision-on-emirates-road",
+    "https://gulfnews.com/uae/sharjah/12-dead-31-injured-in-sharjah-bus-truck-collision-1.500791143",
+    "https://www.thenationalnews.com/news/uae/2026/12/21/12-killed-in-collision-between-truck-and-bus-in-sharjah/",
+    "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12"
+  ]
+}
