@@ -1,0 +1,29 @@
+{
+  "id": "dubai-wedding-photo-permit-20261221",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "21 Dec",
+  "headline_card": ["WEDDING PHOTOS", "NEED A PERMIT", "FROM 1 JANUARY"],
+  "hook_ml": "ജനുവരി 1 മുതൽ ദുബായിൽ കല്യാണ ഫോട്ടോ എടുക്കാൻ പെർമിറ്റ് വേണം.",
+  "beats": [
+    {"card": "Dh500 per event", "text": "From 1 January 2027, photographers and companies need a Dh500 permit for each public wedding or social event in Dubai.", "ml": "ഓരോ കല്യാണത്തിനും പരിപാടിക്കും 500 ദിർഹം പെർമിറ്റ് വേണം."},
+    {"card": "Licence + host's OK", "text": "Companies need a valid commercial licence, and everyone needs written permission from the event host.", "ml": "കമ്പനിക്ക് ലൈസൻസും, പരിപാടി നടത്തുന്നവരുടെ എഴുതിയ അനുമതിയും നിർബന്ധം."},
+    {"card": "Dh10,000 fine", "text": "Shooting without a permit brings a Dh10,000 fine. Repeat offenders face up to Dh40,000.", "ml": "പെർമിറ്റ് ഇല്ലെങ്കിൽ 10,000 ദിർഹം പിഴ. വീണ്ടും ചെയ്താൽ 40,000 ദിർഹം വരെ."},
+    {"card": "Dubai Media Council", "text": "The Dubai Media Council and the Community Development Authority say the rule protects the privacy of these events.", "ml": "പരിപാടികളുടെ സ്വകാര്യത സംരക്ഷിക്കാനാണ് ഈ നിയമം എന്ന് ദുബായ് മീഡിയ കൗൺസിൽ."}
+  ],
+  "question": "FAIR RULE OR TOO STRICT?",
+  "question_ml": "നല്ല നിയമമോ, അതോ കടുപ്പമോ?",
+  "caption": {
+    "en": "Wedding photographers in Dubai will need a Dh500 permit for every event from 1 January 2027.\nThe Dubai Media Council says photographers and companies must also have written permission from the host, and companies need a commercial licence. Working without a permit means a Dh10,000 fine, rising to Dh40,000 for repeat offenders. Fair rule or too strict?",
+    "ml": "ജനുവരി 1 മുതൽ ദുബായിൽ കല്യാണ ഫോട്ടോഗ്രാഫർമാർക്ക് 500 ദിർഹം പെർമിറ്റ് നിർബന്ധം.",
+    "hi": "1 जनवरी से दुबई में शादी के फोटोग्राफरों को हर इवेंट के लिए 500 दिरहम परमिट लेना होगा।",
+    "bn": "১ জানুয়ারি থেকে দুবাইয়ে বিয়ের ফটোগ্রাফারদের প্রতি অনুষ্ঠানে ৫০০ দিরহামের পারমিট লাগবে।",
+    "search": "dubai wedding photography permit dh500 fine dh10000 photographer rules 2027"
+  },
+  "hashtags": ["#Dubai", "#UAENews", "#DubaiWedding"],
+  "sources": [
+    "https://gulfnews.com/uae/government/dubai-introduces-dh500-wedding-photography-permit-fines-of-up-to-dh40000-1.500790503",
+    "https://www.thenationalnews.com/news/uae/2026/12/20/dh10000-fine-for-photographers-taking-wedding-pictures-in-dubai-without-permit/"
+  ]
+}
