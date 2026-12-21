@@ -1,0 +1,30 @@
+{
+  "id": "abu-dhabi-multi-crash-20261221",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "21 Dec",
+  "headline_card": ["1 DEAD, 33 HURT", "ABU DHABI CRASH", "NEAR RAMHAN ISLAND"],
+  "hook_ml": "അബുദാബിയിൽ നിരവധി വാഹനങ്ങൾ കൂട്ടിയിടിച്ചു. ഒരാൾ മരിച്ചു, 33 പേർക്ക് പരിക്ക്.",
+  "beats": [
+    {"card": "1 dead, 33 injured", "text": "Abu Dhabi Police say one person died and 33 were hurt when several vehicles collided on Monday morning.", "ml": "ഒരാൾ മരിച്ചു, 33 പേർക്ക് പരിക്ക് എന്ന് അബുദാബി പോലീസ്."},
+    {"card": "Sheikh Khalifa bin Zayed Rd", "text": "The crash happened on Sheikh Khalifa bin Zayed Road, near Ramhan Island.", "ml": "ഷെയ്ഖ് ഖലീഫ ബിൻ സായിദ് റോഡിൽ, റംഹാൻ ഐലൻഡിന് സമീപം."},
+    {"card": "11 serious, 4 moderate", "text": "Of the 33 injured, 11 are in serious condition, 4 moderate and 18 minor. All were taken to hospital.", "ml": "11 പേരുടെ നില ഗുരുതരം, 4 പേർക്ക് മിതമായ പരിക്ക്, 18 പേർക്ക് നിസ്സാര പരിക്ക്."},
+    {"card": "Keep a safe distance", "text": "Traffic is back to normal. Police urge drivers to keep a safe gap and trust only official updates.", "ml": "സുരക്ഷിത അകലം പാലിക്കൂ, ഔദ്യോഗിക വിവരങ്ങൾ മാത്രം വിശ്വസിക്കൂ എന്ന് പോലീസ്."}
+  ],
+  "question": "KEEP YOUR DISTANCE.",
+  "question_ml": "മുന്നിലെ വണ്ടിയിൽ നിന്ന് അകലം പാലിക്കൂ.",
+  "caption": {
+    "en": "One person was killed and 33 injured when several vehicles collided on Sheikh Khalifa bin Zayed Road in Abu Dhabi on Monday morning.\nAbu Dhabi Police say 11 of the injured are in serious condition, 4 moderate and 18 minor, and all were taken to hospital. The crash was near Ramhan Island, and traffic has since returned to normal. Police are asking drivers to keep a safe following distance and to rely only on official updates. Our thoughts are with the families. Do you leave enough gap on the highway?",
+    "ml": "അബുദാബി ഷെയ്ഖ് ഖലീഫ ബിൻ സായിദ് റോഡിൽ വാഹനാപകടം: ഒരാൾ മരിച്ചു, 33 പേർക്ക് പരിക്ക്.",
+    "hi": "अबू धाबी के शेख खलीफा बिन जायद रोड पर कई वाहनों की टक्कर, एक की मौत, 33 घायल।",
+    "bn": "আবুধাবির শেখ খলিফা বিন জায়েদ রোডে একাধিক গাড়ির সংঘর্ষে একজন নিহত, ৩৩ জন আহত।",
+    "search": "abu dhabi accident sheikh khalifa bin zayed road ramhan island crash 1 dead 33 injured today"
+  },
+  "hashtags": ["#AbuDhabi", "#UAENews", "#RoadSafety"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/emergencies/1-dead-33-injured-in-multi-vehicle-accident-on-abu-dhabissheikh-khalifa-bin-zayed-road",
+    "https://gulfnews.com/uae/transport/one-dead-33-injured-in-multi-vehicle-collision-in-abu-dhabi-1.500791318",
+    "https://www.emirates247.com/uae/abu-dhabi-one-killed-33-injured-in-multi-vehicle-collision-on-sheikh-khalifa-bin-zayed-road/9025"
+  ]
+}
