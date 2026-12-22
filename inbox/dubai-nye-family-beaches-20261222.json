@@ -1,0 +1,29 @@
+{
+  "id": "dubai-nye-family-beaches-20261222",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "22 Dec",
+  "headline_card": ["NEW YEAR'S EVE", "6 DUBAI BEACHES", "FAMILIES ONLY"],
+  "hook_ml": "പുതുവത്സര രാത്രിയിൽ ദുബായിലെ 6 ബീച്ചുകൾ കുടുംബങ്ങൾക്ക് മാത്രം.",
+  "beats": [
+    {"card": "6 beaches for families", "text": "Jumeirah beaches 1, 2 and 3, Umm Suqeim 1 and 2, and Al Mamzar Beach are set aside for families.", "ml": "ജുമൈറ 1, 2, 3, ഉമ്മു സുഖൈം 1, 2, അൽ മംസാർ ബീച്ച് എന്നിവ കുടുംബങ്ങൾക്ക് മാത്രം."},
+    {"card": "3pm Dec 31 to 6am Jan 1", "text": "The family-only rule runs from 3pm on Thursday, December 31 until 6am on Friday, January 1.", "ml": "ഡിസംബർ 31 വ്യാഴം വൈകിട്ട് 3 മുതൽ ജനുവരി 1 രാവിലെ 6 വരെ."},
+    {"card": "12 parks open till 1am", "text": "Dubai Municipality is also keeping 12 public parks open until 1am for the celebrations.", "ml": "12 പാർക്കുകൾ രാത്രി 1 മണി വരെ തുറന്നിരിക്കും."},
+    {"card": "Metro runs 44 hours", "text": "Metro Red and Green Lines run nonstop for 44 hours, from 5am Dec 31 to 1am Jan 2.", "ml": "മെട്രോ റെഡ്, ഗ്രീൻ ലൈനുകൾ 44 മണിക്കൂർ തുടർച്ചയായി ഓടും."}
+  ],
+  "question": "BEACH OR BURJ?",
+  "question_ml": "പുതുവത്സരം എവിടെ? ബീച്ചിലോ ബുർജ് ഖലീഫയിലോ?",
+  "caption": {
+    "en": "Six Dubai beaches will be for families only on New Year's Eve.\nDubai Municipality has reserved Jumeirah beaches 1, 2 and 3, Umm Suqeim beaches 1 and 2 and Al Mamzar Beach for families from 3pm on Thursday, December 31 until 6am on Friday, January 1. Twelve parks will stay open until 1am, and the Metro Red and Green Lines will run for 44 hours straight from 5am on December 31. Where are you spending New Year's Eve?",
+    "ml": "പുതുവത്സര രാത്രിയിൽ ദുബായിലെ 6 ബീച്ചുകൾ കുടുംബങ്ങൾക്ക് മാത്രം, ഡിസംബർ 31 വൈകിട്ട് 3 മുതൽ.",
+    "hi": "नए साल की रात दुबई के 6 बीच सिर्फ परिवारों के लिए रहेंगे, 31 दिसंबर दोपहर 3 बजे से।",
+    "bn": "নববর্ষের রাতে দুবাইয়ের ৬টি সৈকত শুধু পরিবারের জন্য, ৩১ ডিসেম্বর বিকেল ৩টা থেকে।",
+    "search": "dubai new year eve 2027 family beaches jumeirah umm suqeim al mamzar parks metro 44 hours"
+  },
+  "hashtags": ["#Dubai", "#NewYearsEve", "#UAENews"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/new-years-eve-2027-dubai-six-beaches-reserved-for-families-december-31",
+    "https://www.thenationalnews.com/news/uae/2026/12/22/six-dubai-beaches-to-be-reserved-for-families-during-new-year-celebrations/"
+  ]
+}
