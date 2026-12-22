@@ -1,0 +1,30 @@
+{
+  "id": "uae-prisoner-paid-release-20261222",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "22 Dec",
+  "headline_card": ["NEW UAE LAW", "PAY FOR EARLY", "PRISON RELEASE"],
+  "hook_ml": "യുഎഇയിൽ പുതിയ നിയമം. ചില തടവുകാർക്ക് പണം അടച്ച് നേരത്തെ പുറത്തിറങ്ങാം.",
+  "beats": [
+    {"card": "Sentences up to 3 years", "text": "The UAE government has amended the prisons law so inmates serving up to 3 years can apply to pay for early release.", "ml": "3 വർഷം വരെ ശിക്ഷ ലഭിച്ചവർക്ക് പണം അടച്ച് നേരത്തെ പുറത്തിറങ്ങാൻ അപേക്ഷിക്കാം."},
+    {"card": "1 year or less: no wait", "text": "Sentences of 1 year or less need no time served first. Longer ones must serve at least one third.", "ml": "ഒരു വർഷം വരെ ശിക്ഷയുള്ളവർക്ക് ഉടൻ അപേക്ഷിക്കാം. അതിൽ കൂടുതലെങ്കിൽ മൂന്നിലൊന്ന് അനുഭവിക്കണം."},
+    {"card": "Fee tied to income", "text": "The fee depends on the time left and the person's average income. The Attorney General decides each case.", "ml": "ബാക്കി ശിക്ഷാകാലവും വരുമാനവും നോക്കിയാണ് തുക. അറ്റോർണി ജനറൽ തീരുമാനിക്കും."},
+    {"card": "Not for serious crimes", "text": "Terrorism, premeditated murder, human trafficking, money laundering and drug trafficking are excluded.", "ml": "ഭീകരവാദം, ആസൂത്രിത കൊലപാതകം, മനുഷ്യക്കടത്ത്, കള്ളപ്പണം, ലഹരിക്കടത്ത് എന്നിവയ്ക്ക് ബാധകമല്ല."}
+  ],
+  "question": "FAIR OR NOT?",
+  "question_ml": "ഈ നിയമം ശരിയാണോ? നിങ്ങളുടെ അഭിപ്രായം പറയൂ.",
+  "caption": {
+    "en": "New UAE rule: some prisoners can now pay to leave jail early.\nThe UAE government has amended the law on penal and correctional institutions. Inmates serving sentences of up to 3 years can apply. Those with 1 year or less need not serve any time first, while longer sentences need at least one third served. The fee is based on the remaining sentence and the person's average income, committees set up by the Attorney General review each request, and the conviction itself stays on record. Terrorism, premeditated murder, human trafficking, money laundering and drug trafficking cases are excluded. Do you think this is a fair change?",
+    "ml": "യുഎഇയിൽ 3 വർഷം വരെ ശിക്ഷയുള്ള ചില തടവുകാർക്ക് പണം അടച്ച് നേരത്തെ പുറത്തിറങ്ങാം.",
+    "hi": "यूएई में 3 साल तक की सजा वाले कुछ कैदी अब शुल्क देकर जल्दी रिहाई के लिए आवेदन कर सकते हैं।",
+    "bn": "আমিরাতে ৩ বছর পর্যন্ত সাজাপ্রাপ্ত কিছু বন্দি এখন টাকা দিয়ে আগে মুক্তির আবেদন করতে পারবেন।",
+    "search": "uae prisoner early release payment new law 2026 attorney general penal correctional institutions"
+  },
+  "hashtags": ["#UAE", "#UAENews", "#UAELaw"],
+  "sources": [
+    "https://gulfnews.com/uae/government/uae-changes-prisoner-release-rules-who-can-pay-to-leave-jail-early-1.500792362",
+    "https://www.thenationalnews.com/news/uae/2026/12/22/uae-changes-law-allowing-for-early-release-of-prisoners/",
+    "https://www.virginradiodubai.com/trending/uae/uae-amends-law-to-outline-payment-rules-for-prisoner-release/"
+  ]
+}
