@@ -1,0 +1,29 @@
+{
+  "id": "uae-2027-year-of-resilience-20261223",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "23 Dec",
+  "headline_card": ["2027 IN THE UAE", "YEAR OF", "RESILIENCE"],
+  "hook_ml": "2027 യുഎഇയിൽ 'പ്രതിരോധശേഷിയുടെ വർഷം'. പ്രസിഡന്റിന്റെ പ്രഖ്യാപനം.",
+  "beats": [
+    {"card": "Announced by the President", "text": "UAE President Sheikh Mohamed bin Zayed named 2027 the Year of Resilience on Wednesday, in a post on X.", "ml": "യുഎഇ പ്രസിഡന്റ് ശൈഖ് മുഹമ്മദ് ബിൻ സായിദ് ബുധനാഴ്ച X-ൽ ആണ് പ്രഖ്യാപിച്ചത്."},
+    {"card": "After the Year of Family", "text": "It follows 2026, which the UAE marked as the Year of Family.", "ml": "2026 ആയിരുന്നു കുടുംബ വർഷം. ഇനി 2027 പ്രതിരോധശേഷിയുടെ വർഷം."},
+    {"card": "February 28 every year", "text": "February 28 will be observed each year as the Day of Resilience, the date the Iran war began this year.", "ml": "എല്ലാ വർഷവും ഫെബ്രുവരി 28 'പ്രതിരോധശേഷി ദിനം' ആയി ആചരിക്കും."},
+    {"card": "The aim", "text": "The year aims to boost national preparedness and help the community adapt to future change.", "ml": "രാജ്യത്തിന്റെ തയ്യാറെടുപ്പ് ശക്തമാക്കുകയാണ് ലക്ഷ്യം."}
+  ],
+  "question": "WHAT DOES RESILIENCE MEAN TO YOU?",
+  "question_ml": "നിങ്ങൾക്ക് 'പ്രതിരോധശേഷി' എന്നാൽ എന്താണ്?",
+  "caption": {
+    "en": "2027 will be the Year of Resilience in the UAE.\nPresident Sheikh Mohamed bin Zayed announced it on Wednesday, following the Year of Family in 2026. February 28, the date the Iran war began this year, will be observed every year as the Day of Resilience. The goal is stronger national preparedness and a community ready for future change. What does resilience mean to you after this year?",
+    "ml": "2027 യുഎഇയിൽ പ്രതിരോധശേഷിയുടെ വർഷം, ഫെബ്രുവരി 28 എല്ലാ വർഷവും പ്രതിരോധശേഷി ദിനം.",
+    "hi": "यूएई में 2027 'रेज़िलिएंस का साल' होगा, 28 फरवरी हर साल 'रेज़िलिएंस डे' मनाया जाएगा।",
+    "bn": "আমিরাতে ২০২৭ হবে 'রেজিলিয়েন্স বছর', প্রতি বছর ২৮ ফেব্রুয়ারি পালিত হবে 'রেজিলিয়েন্স দিবস'।",
+    "search": "uae 2027 year of resilience day of resilience february 28 sheikh mohamed bin zayed"
+  },
+  "hashtags": ["#UAE", "#YearOfResilience", "#UAENews"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/uae-president-announces-2027-as-year-of-resilience",
+    "https://www.thenationalnews.com/news/uae/2026/12/23/president-sheikh-mohamed-declares-2027-the-year-of-resilience/"
+  ]
+}
