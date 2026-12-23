@@ -1,0 +1,30 @@
+{
+  "id": "uae-federal-speed-cut-20261223",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "23 Dec",
+  "headline_card": ["120 TO 100 KM/H", "ON E84 AND E64", "FROM DEC 29"],
+  "hook_ml": "ഡിസംബർ 29 മുതൽ രണ്ട് പ്രധാന ഫെഡറൽ റോഡുകളിൽ സ്പീഡ് ലിമിറ്റ് കുറയുന്നു.",
+  "beats": [
+    {"card": "Two federal roads", "text": "Sheikh Khalifa bin Zayed Street (E84) and Al Watan Street (E64) get new speed limits first.", "ml": "ശൈഖ് ഖലീഫ ബിൻ സായിദ് സ്ട്രീറ്റ് (E84), അൽ വതൻ സ്ട്രീറ്റ് (E64) എന്നിവയിലാണ് ആദ്യ മാറ്റം."},
+    {"card": "Cars: 120 to 100 km/h", "text": "Light vehicles drop from 120 km/h to 100 km/h on both roads from Tuesday, December 29.", "ml": "കാറുകൾക്ക് 120-ൽ നിന്ന് 100 കി.മീ ആയി കുറയും. ഡിസംബർ 29 ചൊവ്വ മുതൽ."},
+    {"card": "Heavy vehicles: 80 and 70", "text": "Heavy vehicles are limited to 80 km/h on Al Watan Street and 70 km/h on Sheikh Khalifa bin Zayed Street.", "ml": "ഹെവി വാഹനങ്ങൾക്ക് അൽ വതനിൽ 80, ശൈഖ് ഖലീഫ സ്ട്രീറ്റിൽ 70 കി.മീ."},
+    {"card": "More roads to follow", "text": "The Interior and Infrastructure ministries say more federal roads will be revised in phases, for road safety.", "ml": "റോഡ് സുരക്ഷയ്ക്കായി കൂടുതൽ ഫെഡറൽ റോഡുകളിൽ ഘട്ടം ഘട്ടമായി മാറ്റം വരും."}
+  ],
+  "question": "IS 100 KM/H THE RIGHT LIMIT?",
+  "question_ml": "100 കി.മീ ശരിയായ ലിമിറ്റ് ആണോ?",
+  "caption": {
+    "en": "Speed limits drop on two big UAE federal roads from December 29.\nThe Ministry of Interior and the Ministry of Energy and Infrastructure announced that cars on Sheikh Khalifa bin Zayed Street (E84) and Al Watan Street (E64) go from 120 km/h to 100 km/h. Heavy vehicles get 80 km/h on Al Watan and 70 km/h on Sheikh Khalifa bin Zayed. More federal roads will follow in phases. Do you use these roads, and is 100 km/h the right limit?",
+    "ml": "ഡിസംബർ 29 മുതൽ E84, E64 റോഡുകളിൽ കാറുകൾക്ക് 100 കി.മീ മാത്രം.",
+    "hi": "29 दिसंबर से E84 और E64 पर कारों की स्पीड लिमिट 120 से घटकर 100 किमी/घंटा।",
+    "bn": "২৯ ডিসেম্বর থেকে E84 ও E64 রাস্তায় গাড়ির গতিসীমা ১২০ থেকে কমে ১০০ কিমি/ঘণ্টা।",
+    "search": "uae new speed limit december 29 sheikh khalifa bin zayed street e84 al watan street e64 100 kmh heavy vehicles"
+  },
+  "hashtags": ["#UAE", "#SpeedLimit", "#UAENews"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/transport/uae-revises-speed-limits-on-several-federal-roads-from-dec-29",
+    "https://gulfnews.com/uae/transport/uae-to-cut-speed-limits-on-two-major-federal-roads-from-december-29-1.500794314",
+    "https://www.thenationalnews.com/news/uae/2026/12/23/uae-lowers-speed-limits-on-two-roads-after-fatal-crashes/"
+  ]
+}
