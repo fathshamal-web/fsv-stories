@@ -1,0 +1,29 @@
+{
+  "id": "al-sila-earthquake-20261224",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "24 Dec",
+  "headline_card": ["3.2 EARTHQUAKE", "IN AL SILA", "ABU DHABI"],
+  "hook_ml": "ഇന്ന് പുലർച്ചെ അബുദാബിയിലെ അൽ സിലയിൽ ചെറിയ ഭൂചലനം.",
+  "beats": [
+    {"card": "2.13am, Thursday", "text": "The National Centre of Meteorology recorded a magnitude 3.2 earthquake in Al Sila at about 2.13am.", "ml": "പുലർച്ചെ ഏകദേശം 2.13-ന് 3.2 തീവ്രതയുള്ള ഭൂചലനം NCM രേഖപ്പെടുത്തി."},
+    {"card": "350 km west of the capital", "text": "Al Sila is a desert town in Al Dhafra, about 350 km west of Abu Dhabi city.", "ml": "അബുദാബി നഗരത്തിൽ നിന്ന് ഏകദേശം 350 കി.മീ പടിഞ്ഞാറ്, അൽ ദഫ്റ മേഖലയിലാണ് അൽ സില."},
+    {"card": "Felt, but no damage", "text": "Residents felt the tremor, Khaleej Times reports. A quake this size is not expected to cause damage.", "ml": "താമസക്കാർക്ക് കുലുക്കം അനുഭവപ്പെട്ടു. ഇത്ര ചെറിയ ഭൂചലനം നാശനഷ്ടം ഉണ്ടാക്കാറില്ല."},
+    {"card": "2nd Al Sila quake", "text": "Al Sila also had a magnitude 3.5 quake in August 2025.", "ml": "2025 ഓഗസ്റ്റിലും അൽ സിലയിൽ 3.5 തീവ്രതയുള്ള ഭൂചലനം ഉണ്ടായിരുന്നു."}
+  ],
+  "question": "DID YOU FEEL IT?",
+  "question_ml": "നിങ്ങൾക്ക് കുലുക്കം അനുഭവപ്പെട്ടോ?",
+  "caption": {
+    "en": "A 3.2 magnitude earthquake shook Abu Dhabi's Al Sila early this morning.\nThe National Centre of Meteorology recorded the quake at about 2.13am on Thursday in Al Sila, a desert town in Al Dhafra about 350 km west of Abu Dhabi city. Residents felt the tremor, but a quake of this size is not expected to cause damage. It is the town's second quake since a 3.5 in August 2025. Did you feel it?",
+    "ml": "അബുദാബിയിലെ അൽ സിലയിൽ പുലർച്ചെ 3.2 തീവ്രതയുള്ള ഭൂചലനം.",
+    "hi": "अबू धाबी के अल सिला में तड़के 3.2 तीव्रता का भूकंप दर्ज।",
+    "bn": "আবুধাবির আল সিলায় ভোরে ৩.২ মাত্রার ভূমিকম্প।",
+    "search": "uae earthquake today al sila abu dhabi 3.2 magnitude ncm al dhafra tremor"
+  },
+  "hashtags": ["#UAE", "#AbuDhabi", "#Earthquake"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/earthquake-abu-dhabi-al-sila-residents-feel-tremors",
+    "https://www.thenationalnews.com/news/uae/2026/12/24/32-magnitude-earthquake-recorded-in-abu-dhabis-al-sila/"
+  ]
+}
