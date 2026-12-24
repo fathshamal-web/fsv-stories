@@ -1,0 +1,30 @@
+{
+  "id": "uae-event-filming-rules-20261224",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "24 Dec",
+  "headline_card": ["NEW UAE RULES", "FILMING WEDDINGS", "AND EVENTS"],
+  "hook_ml": "കല്യാണവും പരിപാടികളും ഷൂട്ട് ചെയ്യുന്നവർക്ക് യുഎഇയിൽ പുതിയ നിയമങ്ങൾ.",
+  "beats": [
+    {"card": "3 privacy levels", "text": "The National Media Authority now rates social events as low, medium or high privacy, based on guests and invites.", "ml": "പരിപാടികളെ കുറഞ്ഞ, ഇടത്തരം, ഉയർന്ന സ്വകാര്യത എന്നിങ്ങനെ മൂന്നായി തിരിക്കും."},
+    {"card": "Advertiser Permit needed", "text": "Content creators covering weddings and events need an Advertiser Permit, plus local permits before filming.", "ml": "കണ്ടന്റ് ക്രിയേറ്റർമാർക്ക് അഡ്വർടൈസർ പെർമിറ്റും പ്രാദേശിക അനുമതിയും നിർബന്ധം."},
+    {"card": "No AI-altered footage", "text": "Using AI to change photos, videos or audio in a way that distorts the event or misleads people is banned.", "ml": "AI ഉപയോഗിച്ച് ഫോട്ടോയും വീഡിയോയും മാറ്റി ആളുകളെ തെറ്റിദ്ധരിപ്പിക്കുന്നത് നിരോധിച്ചു."},
+    {"card": "Kids need parents' OK", "text": "Documented parent or guardian consent is required before filming children or posting their pictures.", "ml": "കുട്ടികളുടെ ഫോട്ടോ എടുക്കാനും പോസ്റ്റ് ചെയ്യാനും മാതാപിതാക്കളുടെ സമ്മതം വേണം."}
+  ],
+  "question": "WILL WEDDING REELS CHANGE?",
+  "question_ml": "ഇനി കല്യാണ റീലുകൾ മാറുമോ?",
+  "caption": {
+    "en": "New UAE rules for anyone filming weddings and social events.\nThe National Media Authority has issued guidelines that sort social events into low, medium and high privacy levels. Content creators need an Advertiser Permit and local permits before covering events. Guests must be told about filming in advance, parents must give documented consent before children are filmed, and using AI to alter footage in a misleading way is banned. Coverage should also avoid showing off extravagance, and violators face fines. Will this change wedding reels?",
+    "ml": "കല്യാണവും പരിപാടികളും ഷൂട്ട് ചെയ്യാൻ യുഎഇയിൽ പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ.",
+    "hi": "यूएई में शादियों और सामाजिक कार्यक्रमों की फिल्मिंग के लिए नए नियम।",
+    "bn": "ইউএইতে বিয়ে ও সামাজিক অনুষ্ঠানের ভিডিও করার নতুন নিয়ম।",
+    "search": "uae new rules filming weddings social events content creators advertiser permit national media authority ai privacy"
+  },
+  "hashtags": ["#UAE", "#UAENews", "#ContentCreators"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/uae-new-social-event-content-guidelines-creators-fines",
+    "https://gulfnews.com/uae/government/uae-issues-new-rules-for-media-coverage-of-social-occasions-1.500794957",
+    "https://www.thenationalnews.com/news/uae/2026/12/24/uae-warns-against-portrayals-of-extravagance-at-events-under-new-media-rules/"
+  ]
+}
