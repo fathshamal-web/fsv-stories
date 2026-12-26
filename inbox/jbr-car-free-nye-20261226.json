@@ -1,0 +1,29 @@
+{
+  "id": "jbr-car-free-nye-20261226",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "26 Dec",
+  "headline_card": ["JBR CAR-FREE", "NEW YEAR'S EVE", "FROM 4PM"],
+  "hook_ml": "പുതുവത്സര രാത്രിയിൽ ജെബിആറിൽ സ്വകാര്യ കാറുകൾക്ക് പ്രവേശനമില്ല.",
+  "beats": [
+    {"card": "Private cars out at 4pm", "text": "From 4pm on Thursday, December 31, JBR becomes pedestrian-only. RTA says the time may change with traffic.", "ml": "ഡിസംബർ 31 വ്യാഴം വൈകിട്ട് 4 മുതൽ ജെബിആർ കാൽനടക്കാർക്ക് മാത്രം."},
+    {"card": "Only taxis allowed", "text": "Taxis are the only vehicles let in, through King Salman bin Abdulaziz Al Saud Street.", "ml": "ടാക്സികൾക്ക് മാത്രം അനുമതി, കിംഗ് സൽമാൻ സ്ട്രീറ്റ് വഴി."},
+    {"card": "Metro: DMCC or Sobha", "text": "Metro riders should get off at DMCC or Sobha Realty. Tram riders can use JBR 1 or JBR 2.", "ml": "മെട്രോയിൽ DMCC അല്ലെങ്കിൽ ശോഭ റിയൽറ്റി സ്റ്റേഷനിൽ ഇറങ്ങാം. ട്രാമിൽ JBR 1, JBR 2."},
+    {"card": "6,000 RTA staff", "text": "RTA is putting 6,000 staff on duty for celebrations at 33 locations with 42 fireworks displays.", "ml": "33 സ്ഥലങ്ങളിൽ 42 വെടിക്കെട്ടുകൾ. 6,000 ആർടിഎ ജീവനക്കാർ ഡ്യൂട്ടിയിൽ."}
+  ],
+  "question": "TAXI, METRO OR WALK?",
+  "question_ml": "ടാക്സിയോ, മെട്രോയോ, നടന്നോ? നിങ്ങൾ എങ്ങനെ പോകും?",
+  "caption": {
+    "en": "JBR goes car-free from 4pm on New Year's Eve.\nDubai's RTA says private cars cannot enter JBR from 4pm on Thursday, December 31, and the area becomes pedestrian-only. Only taxis can get in, via King Salman bin Abdulaziz Al Saud Street. Metro users should exit at DMCC or Sobha Realty, and tram users at JBR 1 or JBR 2. How are you getting to the fireworks?",
+    "ml": "ഡിസംബർ 31 വൈകിട്ട് 4 മുതൽ ജെബിആറിൽ സ്വകാര്യ കാറുകൾക്ക് പ്രവേശനമില്ല, ടാക്സിക്ക് മാത്രം അനുമതി.",
+    "hi": "31 दिसंबर शाम 4 बजे से JBR में निजी कारें नहीं जा सकेंगी, सिर्फ टैक्सी को अनुमति।",
+    "bn": "৩১ ডিসেম্বর বিকেল ৪টা থেকে JBR-এ ব্যক্তিগত গাড়ি ঢুকতে পারবে না, শুধু ট্যাক্সি চলবে।",
+    "search": "dubai jbr car free new year eve 2027 rta private car ban taxi only metro dmcc sobha realty tram"
+  },
+  "hashtags": ["#Dubai", "#NewYearsEve", "#UAENews"],
+  "sources": [
+    "https://gulfnews.com/uae/dubai-new-years-eve-2027-rta-announces-jbr-private-car-ban-from-4pm-1.500796749",
+    "https://www.dubaistandard.com/dubai-new-years-eve-2027-rta-to-ban-private-cars-in-jbr-from-4pm/"
+  ]
+}
