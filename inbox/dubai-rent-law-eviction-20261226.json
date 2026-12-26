@@ -1,0 +1,29 @@
+{
+  "id": "dubai-rent-law-eviction-20261226",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "25 Dec",
+  "headline_card": ["DUBAI RENT RULES", "3 MONTHS NOTICE", "FOR EVICTION"],
+  "hook_ml": "ദുബായിൽ വാടകക്കാർക്കും ഉടമകൾക്കും പുതിയ നിയമം.",
+  "beats": [
+    {"card": "3 months' notice", "text": "Landlords must tell tenants the reason for eviction at least three months ahead, unless both sides agree otherwise.", "ml": "ഒഴിപ്പിക്കാൻ കുറഞ്ഞത് മൂന്ന് മാസം മുമ്പ് കാരണം സഹിതം അറിയിക്കണം."},
+    {"card": "Register your lease", "text": "Unregistered leases cannot back money claims. There is a three-month window to register with Dubai Land Department.", "ml": "രജിസ്റ്റർ ചെയ്യാത്ത കരാറിൽ പണം ചോദിക്കാൻ പറ്റില്ല. രജിസ്റ്റർ ചെയ്യാൻ മൂന്ന് മാസം."},
+    {"card": "Judges only from 1 Jan 2027", "text": "The Rental Disputes Center moves under the Dubai Judicial Council. One judge for disputes up to Dh100,000.", "ml": "ജനുവരി 1 മുതൽ വാടക തർക്കങ്ങൾ ജഡ്ജിമാർ മാത്രം തീർക്കും."},
+    {"card": "Eviction can be appealed", "text": "Tenants can appeal an eviction order whatever the amount involved, under the new rules.", "ml": "ഒഴിപ്പിക്കൽ ഉത്തരവിനെതിരെ തുക നോക്കാതെ അപ്പീൽ നൽകാം."}
+  ],
+  "question": "GOOD NEWS FOR TENANTS?",
+  "question_ml": "ഇത് വാടകക്കാർക്ക് നല്ല വാർത്തയാണോ?",
+  "caption": {
+    "en": "Dubai has new rental laws, and eviction now needs at least three months' notice with a reason.\nSheikh Mohammed issued two laws on Friday. Unregistered leases can no longer be used for payment or compensation claims, and from 1 January 2027 only judges will decide rental disputes. Tenants can also appeal any eviction order.\nIs your lease registered?",
+    "ml": "ദുബായിൽ ഒഴിപ്പിക്കാൻ ഇനി കുറഞ്ഞത് മൂന്ന് മാസത്തെ നോട്ടീസ് വേണം.",
+    "hi": "दुबई में अब किरायेदार को निकालने से पहले कम से कम तीन महीने का नोटिस ज़रूरी है।",
+    "bn": "দুবাইয়ে এখন ভাড়াটিয়াকে উচ্ছেদের আগে অন্তত তিন মাসের নোটিশ লাগবে।",
+    "search": "dubai new rental law eviction notice tenants landlords ejari"
+  },
+  "hashtags": ["#Dubai", "#DubaiRent", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+    "https://gulfbusiness.com/en/2026/dubai/dubai-new-rental-laws-eviction-notice-landlords-tenant/"
+  ]
+}
