@@ -1,0 +1,31 @@
+{
+  "id": "hull-liverpool-1-1-20261227",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "Premier League",
+  "date": "26 Dec",
+  "score": "Hull City 1-1 Liverpool",
+  "upset": true,
+  "slots": {"big_club": "Liverpool"},
+  "hook": 1,
+  "hook_ml": "ബോക്സിംഗ് ഡേയിൽ ഹൾ സിറ്റിക്ക് മുന്നിൽ ലിവർപൂൾ കുരുങ്ങി.",
+  "beats": [
+    {"card": "Mac Allister · 45+'", "text": "Mac Allister glanced in a Szoboszlai corner in first-half stoppage time.", "ml": "ആദ്യ പകുതിയുടെ അവസാനം സോബോസ്ലായിയുടെ കോർണറിൽ മാക് അലിസ്റ്റർ ഗോൾ നേടി."},
+    {"card": "Egan · 61'", "text": "John Egan levelled from close range while Joe Gomez was off the pitch on the referee's order.", "ml": "61-ആം മിനിറ്റിൽ ജോൺ ഈഗൻ സമനില ഗോൾ. ആ സമയം ജോ ഗോമസ് റഫറിയുടെ നിർദേശപ്രകാരം പുറത്തായിരുന്നു."},
+    {"card": "Isak · 6 shots, 0 goals", "text": "Isak had 6 shots and has now gone 7 Premier League games without a goal.", "ml": "ഇസാക്ക് 6 ഷോട്ടുകൾ എടുത്തു. തുടർച്ചയായ 7 പ്രീമിയർ ലീഗ് മത്സരങ്ങളിൽ ഗോളില്ല."}
+  ],
+  "question": "ISAK OR THE SQUAD?",
+  "question_ml": "ഇസാക്കിന്റെ പിഴവോ, സ്ക്വാഡിന്റെ കുറവോ?",
+  "caption": {
+    "en": "Liverpool dropped two points at Hull on Boxing Day.\nMac Allister scored before half-time, John Egan equalised on 61 minutes while Gomez was off the pitch, and Isak's goal drought reached 7 league games. Who takes the blame?",
+    "ml": "ഹൾ സിറ്റിക്കെതിരെ ലിവർപൂളിന് 1-1 സമനില മാത്രം.",
+    "hi": "बॉक्सिंग डे पर हल सिटी ने लिवरपूल को 1-1 पर रोका।",
+    "bn": "বক্সিং ডেতে হাল সিটি লিভারপুলকে ১-১ গোলে আটকে দিল।",
+    "search": "hull city vs liverpool 1-1 boxing day isak mac allister egan"
+  },
+  "hashtags": ["#Liverpool", "#LFC", "#PremierLeague"],
+  "sources": [
+    "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
+    "https://sports.yahoo.com/soccer/articles/hull-city-1-1-liverpool-212900978.html"
+  ]
+}
