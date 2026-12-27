@@ -1,0 +1,29 @@
+{
+  "id": "uae-beirut-flights-cancelled-20261227",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "27 Dec",
+  "headline_card": ["BEIRUT FLIGHTS", "CANCELLED", "FROM UAE"],
+  "hook_ml": "യുഎഇയിൽ നിന്ന് ബെയ്‌റൂട്ടിലേക്കുള്ള വിമാനങ്ങൾ റദ്ദാക്കി.",
+  "beats": [
+    {"card": "Emirates · Dec 27 and 28", "text": "Emirates cancelled flights EK953/954 and EK957/958 between Dubai and Beirut on December 27 and 28.", "ml": "ഡിസംബർ 27, 28 തീയതികളിലെ എമിറേറ്റ്സിന്റെ ദുബായ്-ബെയ്‌റൂട്ട് വിമാനങ്ങൾ റദ്ദാക്കി."},
+    {"card": "No Beirut connections", "text": "No Dubai connections to Beirut are accepted. Affected passengers will be rebooked and told by email.", "ml": "ദുബായ് വഴി ബെയ്‌റൂട്ടിലേക്ക് കണക്ഷൻ യാത്രക്കാരെ സ്വീകരിക്കില്ല. പുതിയ ബുക്കിംഗ് വിവരം ഇമെയിലിൽ ലഭിക്കും."},
+    {"card": "flydubai FZ8239/8240", "text": "flydubai cancelled its Sunday 10pm Dubai to Beirut flight FZ8239 and the return FZ8240.", "ml": "ഞായർ രാത്രി 10 മണിക്കുള്ള ഫ്ലൈദുബായ് FZ8239 വിമാനവും മടക്ക യാത്രയും റദ്ദാക്കി."},
+    {"card": "Etihad and Air Arabia", "text": "Etihad cancelled Sunday's Abu Dhabi to Beirut flights, and Air Arabia's Sharjah to Beirut flights were delayed.", "ml": "ഇത്തിഹാദ് ഞായറാഴ്ചത്തെ അബുദാബി-ബെയ്‌റൂട്ട് വിമാനങ്ങൾ റദ്ദാക്കി. എയർ അറേബ്യ വിമാനങ്ങൾ വൈകി."}
+  ],
+  "question": "IS YOUR TRIP AFFECTED?",
+  "question_ml": "നിങ്ങളുടെയോ സുഹൃത്തുക്കളുടെയോ യാത്രയെ ഇത് ബാധിച്ചോ?",
+  "caption": {
+    "en": "UAE airlines have cancelled Beirut flights after disruption at Beirut airport.\nEmirates cancelled its Dubai-Beirut flights on December 27 and 28 and will not take Dubai connections to Beirut. flydubai cancelled its Sunday night FZ8239 and return FZ8240, Etihad cancelled Sunday's Abu Dhabi-Beirut services and Air Arabia's Sharjah flights were delayed. Check your flight status before heading to the airport. Is your trip affected?",
+    "ml": "ബെയ്‌റൂട്ട് വിമാനത്താവളത്തിലെ പ്രശ്നം കാരണം യുഎഇ വിമാനക്കമ്പനികൾ ബെയ്‌റൂട്ട് സർവീസുകൾ റദ്ദാക്കി.",
+    "hi": "बेरूत हवाई अड्डे पर रुकावट के कारण यूएई एयरलाइंस ने बेरूत की उड़ानें रद्द कीं।",
+    "bn": "বৈরুত বিমানবন্দরে বিঘ্নের কারণে ইউএই এয়ারলাইনস বৈরুতের ফ্লাইট বাতিল করেছে।",
+    "search": "emirates flydubai etihad air arabia beirut flights cancelled december 27 28 dubai lebanon"
+  },
+  "hashtags": ["#Emirates", "#Beirut", "#UAENews"],
+  "sources": [
+    "https://www.emirates247.com/business/emirates-cancels-dubai-beirut-flights-on-december-27-and-28/9287",
+    "https://gulfnews.com/business/aviation/flydubai-cancels-evening-flights-to-and-from-beirut-amid-regional-tensions-1.500797333"
+  ]
+}
