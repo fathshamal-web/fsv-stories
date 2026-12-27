@@ -1,0 +1,33 @@
+{
+  "id": "al-nassr-al-wasl-1-2-20261227",
+  "type": "emotional_result",
+  "breaking": false,
+  "league": "AFC Champions League Elite",
+  "date": "27 Dec",
+  "score": "Al Nassr 1-2 Al Wasl",
+  "upset": true,
+  "slots": {"big_club": "Al Nassr"},
+  "hook": 1,
+  "hook_ml": "റിയാദിൽ അൽ നസ്റിനെ ദുബായുടെ അൽ വാസൽ വീഴ്ത്തി.",
+  "beats": [
+    {"card": "No Ronaldo, no Mane", "text": "Postecoglou rested Ronaldo and Mane, and Al Wasl went ahead through Serginho on 18 minutes.", "ml": "റൊണാൾഡോയ്ക്കും മാനെയ്ക്കും വിശ്രമം നൽകി. 18-ആം മിനിറ്റിൽ സെർജിഞ്ഞോ അൽ വാസലിന് ലീഡ് നൽകി."},
+    {"card": "Taremi · 66'", "text": "Mehdi Taremi headed in from a corner to make it 2-0 to the UAE side.", "ml": "66-ആം മിനിറ്റിൽ കോർണറിൽ നിന്ന് മെഹ്ദി തരേമിയുടെ ഹെഡർ ഗോൾ. 2-0."},
+    {"card": "Red card · 88'", "text": "Al Najdi was sent off for a second yellow, and Marran's goal in stoppage time came too late.", "ml": "88-ആം മിനിറ്റിൽ അൽ നജ്ദിക്ക് ചുവപ്പ് കാർഡ്. ഇഞ്ചുറി ടൈമിലെ മർറാന്റെ ഗോൾ മതിയായില്ല."},
+    {"card": "Both on 12 points", "text": "Al Wasl moved to fourth in the West Zone, level on 12 points with Al Nassr.", "ml": "വെസ്റ്റ് സോണിൽ അൽ വാസൽ നാലാമത്. ഇരു ടീമുകൾക്കും 12 പോയിന്റ്."}
+  ],
+  "question": "MISTAKE TO REST RONALDO?",
+  "question_ml": "റൊണാൾഡോയ്ക്ക് വിശ്രമം നൽകിയത് തെറ്റായോ?",
+  "caption": {
+    "en": "Al Wasl went to Riyadh and beat Al Nassr 2-1.\nWith Ronaldo and Mane rested, Serginho scored on 18 minutes and Taremi headed in a second on 66. Al Nassr had Al Najdi sent off and only pulled one back in stoppage time. Should Ronaldo have played?",
+    "ml": "റിയാദിൽ അൽ നസ്റിനെ 2-1ന് തോൽപ്പിച്ച് ദുബായുടെ അൽ വാസൽ.",
+    "hi": "दुबई के अल वस्ल ने रियाद में अल नस्र को 2-1 से हराया।",
+    "bn": "দুবাইয়ের আল ওয়াসল রিয়াদে আল নাসরকে ২-১ গোলে হারাল।",
+    "search": "al nassr vs al wasl 1-2 afc champions league elite taremi serginho ronaldo rested"
+  },
+  "hashtags": ["#AlWasl", "#AlNassr", "#ACLElite"],
+  "sources": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1",
+    "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals/",
+    "https://aroundprague.cz/en/news/sport/who-won-al-nassr-vs-al-wasl-al-wasl-win-2-1-as-taremi-scores-and-sets-up-a-goal"
+  ]
+}
