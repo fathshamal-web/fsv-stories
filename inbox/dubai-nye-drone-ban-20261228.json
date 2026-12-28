@@ -1,0 +1,28 @@
+{
+  "id": "dubai-nye-drone-ban-20261228",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "28 Dec",
+  "headline_card": ["DUBAI DRONE BAN", "DEC 31 TO JAN 2"],
+  "hook_ml": "പുതുവത്സര ആഘോഷത്തിന് ദുബായിൽ ഡ്രോൺ പറത്തുന്നതിന് വിലക്ക്.",
+  "beats": [
+    {"card": "3 days · Dec 31 to Jan 2", "text": "Recreational drone flights are suspended in Dubai from 31 December 2026 to 2 January 2027.", "ml": "ഡിസംബർ 31 മുതൽ ജനുവരി 2 വരെ ദുബായിൽ വിനോദത്തിനായി ഡ്രോൺ പറത്താൻ പാടില്ല."},
+    {"card": "Dubai Civil Aviation", "text": "The Dubai Civil Aviation Authority announced the temporary ban on its official Instagram account.", "ml": "ദുബായ് സിവിൽ ഏവിയേഷൻ അതോറിറ്റിയാണ് താൽക്കാലിക വിലക്ക് പ്രഖ്യാപിച്ചത്."},
+    {"card": "Why: NYE crowds", "text": "The aim is to keep the public safe and control the airspace during big New Year events and crowds.", "ml": "പുതുവത്സര തിരക്കിൽ ജനങ്ങളുടെ സുരക്ഷയും ആകാശ നിയന്ത്രണവുമാണ് ലക്ഷ്യം."}
+  ],
+  "question": "NYE VIDEOS FROM THE GROUND?",
+  "question_ml": "ഇത്തവണ പുതുവത്സര വീഡിയോ ഫോണിൽ മാത്രമോ?",
+  "caption": {
+    "en": "No hobby drones over Dubai this New Year.\nThe Dubai Civil Aviation Authority has suspended recreational drone flights across the emirate from 31 December to 2 January, to protect the public and manage the airspace during the busy New Year events. Were you planning to fly one?",
+    "ml": "ഡിസംബർ 31 മുതൽ ജനുവരി 2 വരെ ദുബായിൽ വിനോദ ഡ്രോണുകൾക്ക് വിലക്ക്.",
+    "hi": "31 दिसंबर से 2 जनवरी तक दुबई में शौकिया ड्रोन उड़ाने पर रोक।",
+    "bn": "৩১ ডিসেম্বর থেকে ২ জানুয়ারি দুবাইয়ে শখের ড্রোন ওড়ানো নিষিদ্ধ।",
+    "search": "dubai drone ban new year dcaa recreational drones december 31 january 2"
+  },
+  "hashtags": ["#Dubai", "#UAENews", "#NewYear2027"],
+  "sources": [
+    "https://gulfnews.com/uae/dubai-announces-three-day-recreational-drone-flight-ban-for-new-year-1.500798826",
+    "https://www.thenationalnews.com/news/uae/2026/12/28/dubai-bans-recreational-drone-flights-during-new-year-celebrations/"
+  ]
+}
