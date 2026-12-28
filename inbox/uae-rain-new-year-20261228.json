@@ -1,0 +1,30 @@
+{
+  "id": "uae-rain-new-year-20261228",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "28 Dec",
+  "headline_card": ["RAIN CHANCE", "WED TO JAN 1", "40 KM/H WINDS"],
+  "hook_ml": "ബുധൻ മുതൽ പുതുവത്സര ദിനം വരെ യുഎഇയിൽ മഴയ്ക്ക് സാധ്യത.",
+  "beats": [
+    {"card": "Wed 30 Dec · east, north", "text": "The NCM says light rain is possible on Wednesday over some eastern and northern areas of the UAE.", "ml": "ബുധനാഴ്ച കിഴക്കൻ, വടക്കൻ മേഖലകളിൽ ചെറിയ മഴ പെയ്യാം."},
+    {"card": "Thu 31 Dec · NYE", "text": "On New Year's Eve, rain is possible over some eastern and coastal areas, with winds up to 35 km/h.", "ml": "പുതുവത്സരത്തലേന്ന് കിഴക്കൻ, തീരദേശ മേഖലകളിൽ മഴ സാധ്യത. കാറ്റ് 35 കി.മീ വരെ."},
+    {"card": "Fri 1 Jan · 40 km/h", "text": "New Year's Day: rain chance over coastal, northern and eastern areas, winds up to 40 km/h and blowing dust.", "ml": "ജനുവരി 1ന് തീരദേശ, വടക്കൻ, കിഴക്കൻ മേഖലകളിൽ മഴ സാധ്യത. കാറ്റിൽ പൊടി ഉയരാം."},
+    {"card": "Sea rough at times", "text": "Seas turn slight to moderate on New Year's Day, becoming rough at times in the Arabian Gulf.", "ml": "ജനുവരി 1ന് അറേബ്യൻ ഗൾഫിൽ കടൽ ഇടയ്ക്ക് പ്രക്ഷുബ്ധമാകും."}
+  ],
+  "question": "NYE PLANS OUTDOORS?",
+  "question_ml": "പുതുവത്സര രാത്രി പുറത്താണോ ആഘോഷം?",
+  "caption": {
+    "en": "Rain could visit parts of the UAE from Wednesday to New Year's Day.\nThe NCM five-day bulletin gives a chance of rain over eastern, northern and coastal areas from 30 December to 1 January, with winds up to 40 km/h and blowing dust on New Year's Day. Are your New Year plans outdoors?",
+    "ml": "ബുധൻ മുതൽ ജനുവരി 1 വരെ യുഎഇയുടെ ചില ഭാഗങ്ങളിൽ മഴ സാധ്യത.",
+    "hi": "बुधवार से 1 जनवरी तक यूएई के कुछ हिस्सों में बारिश की संभावना।",
+    "bn": "বুধবার থেকে ১ জানুয়ারি পর্যন্ত ইউএইর কিছু অংশে বৃষ্টির সম্ভাবনা।",
+    "search": "uae weather new year rain ncm forecast january 1 dubai abu dhabi"
+  },
+  "hashtags": ["#UAEWeather", "#UAERain", "#NewYear2027"],
+  "sources": [
+    "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-4c-rain-possible-over-new-year-holiday-1.500797786",
+    "https://www.emirates247.com/uae/uae-weather-fair-to-partly-cloudy-skies-on-monday-temperatures-to-drop-to-3c/9288",
+    "https://www.thenationalnews.com/news/uae/2026/12/28/abu-dhabi-and-dubai-braced-for-heavy-rain-on-new-years-day-amid-cold-snap/"
+  ]
+}
