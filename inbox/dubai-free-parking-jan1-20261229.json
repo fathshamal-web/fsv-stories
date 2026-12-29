@@ -1,0 +1,29 @@
+{
+  "id": "dubai-free-parking-jan1-20261229",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "29 Dec",
+  "headline_card": ["FREE PARKING", "IN DUBAI", "ON JANUARY 1"],
+  "hook_ml": "ജനുവരി 1-ന് ദുബായിൽ പബ്ലിക് പാർക്കിംഗ് ഫ്രീ.",
+  "beats": [
+    {"card": "Friday, 1 January", "text": "RTA says all public parking in Dubai is free on New Year's Day. Fees return on Saturday, 2 January.", "ml": "ജനുവരി 1 വെള്ളിയാഴ്ച പാർക്കിംഗ് ഫ്രീ. ജനുവരി 2 ശനിയാഴ്ച മുതൽ വീണ്ടും പണം."},
+    {"card": "Multi-storey still paid", "text": "The free day does not cover multi-storey car parks. Those stay chargeable as usual.", "ml": "മൾട്ടി സ്റ്റോറി പാർക്കിംഗിൽ സാധാരണ പോലെ പണം നൽകണം."},
+    {"card": "Bus E100 off: Dec 31-Jan 3", "text": "Route E100 will not run from Al Ghubaiba from Dec 31 to Jan 3. Use E101 from Ibn Battuta to Abu Dhabi.", "ml": "E100 ബസ് ഡിസംബർ 31 മുതൽ ജനുവരി 3 വരെ ഇല്ല. അബുദാബിക്ക് ഇബ്ൻ ബത്തൂത്തയിൽ നിന്ന് E101."},
+    {"card": "Boats stop at 8pm Dec 31", "text": "All RTA marine routes stop from 8pm on Dec 31, and sightseeing abra trips are off for the whole day.", "ml": "ഡിസംബർ 31 രാത്രി 8 മുതൽ എല്ലാ ബോട്ട് സർവീസും നിർത്തും. അബ്ര യാത്രകൾ അന്ന് മുഴുവൻ ഇല്ല."}
+  ],
+  "question": "WHERE ARE YOU GOING JAN 1?",
+  "question_ml": "ജനുവരി 1-ന് എങ്ങോട്ടാണ് യാത്ര?",
+  "caption": {
+    "en": "Public parking in Dubai is free on New Year's Day.\nThe RTA says parking costs nothing on Friday, January 1, except in multi-storey car parks, and fees come back on Saturday, January 2. Bus E100 from Al Ghubaiba is off from December 31 to January 3, so Abu Dhabi riders can take E101 from Ibn Battuta. RTA boats stop from 8pm on December 31. Where are you heading on January 1?",
+    "ml": "ജനുവരി 1-ന് ദുബായിൽ പബ്ലിക് പാർക്കിംഗ് ഫ്രീ, മൾട്ടി സ്റ്റോറി ഒഴികെ.",
+    "hi": "1 जनवरी को दुबई में पब्लिक पार्किंग मुफ्त, मल्टी-स्टोरी को छोड़कर।",
+    "bn": "১ জানুয়ারি দুবাইয়ে পাবলিক পার্কিং ফ্রি, মাল্টি-স্টোরি ছাড়া।",
+    "search": "dubai free parking january 1 2027 rta new year holiday bus e100 ferry abra"
+  },
+  "hashtags": ["#Dubai", "#RTA", "#NewYear2027"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/dubai-announces-free-public-parking-on-january-1-for-new-year-holiday",
+    "https://gulfnews.com/uae/dubai/new-year-2027-dubai-announces-free-parking-extended-metro-and-tram-hours-1.500799633"
+  ]
+}
