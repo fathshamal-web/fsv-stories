@@ -1,0 +1,29 @@
+{
+  "id": "abu-dhabi-rent-cap-20261229",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "29 Dec",
+  "headline_card": ["ABU DHABI RENT", "UP TO 20% RISE", "FROM JAN 1"],
+  "hook_ml": "അബുദാബിയിൽ ജനുവരി 1 മുതൽ വാടക 20% വരെ കൂടാം.",
+  "beats": [
+    {"card": "Starts 1 January 2027", "text": "New rent renewal rules start on 1 January, set by ADREC and the ADGM Registration Authority.", "ml": "പുതിയ വാടക നിയമം 2027 ജനുവരി 1 മുതൽ. ADREC-ഉം ADGM-ഉം ചേർന്നാണ് പ്രഖ്യാപനം."},
+    {"card": "0% to 20%, by the index", "text": "Rent up to 5% below the rental index: no rise. More than 40% below: up to 20% at renewal.", "ml": "വാടക ഇൻഡക്സിനേക്കാൾ എത്ര കുറവാണോ, അതനുസരിച്ച് 0% മുതൽ 20% വരെ കൂട്ടാം."},
+    {"card": "Dh70,000 to Dh80,500", "text": "Example: Dh70,000 rent against a Dh100,000 index is 30% below, so the cap is 15%.", "ml": "70,000 ദിർഹം വാടക, ഇൻഡക്സ് 1,00,000 എങ്കിൽ പരമാവധി 15% കൂടി 80,500 ദിർഹം."},
+    {"card": "A cap, not a must", "text": "These are maximums. Landlord and tenant can agree a smaller rise or keep the rent the same.", "ml": "ഇത് പരമാവധി പരിധി മാത്രം. കുറഞ്ഞ വർധനയോ പഴയ വാടകയോ സമ്മതിക്കാം."}
+  ],
+  "question": "WILL YOUR RENT GO UP?",
+  "question_ml": "നിങ്ങളുടെ വാടക കൂടുമോ?",
+  "caption": {
+    "en": "Abu Dhabi rents can rise by up to 20% at renewal from 1 January under new rules.\nThe cap depends on how far your rent sits below the official rental index, from 0% to 20%. You can check yours on the ADREC calculator or ADGM's AccessRP with your contract number, expiry date and rent.\nIs your rent below the index?",
+    "ml": "അബുദാബിയിൽ ജനുവരി 1 മുതൽ പുതിയ വാടക നിയമം, പരമാവധി 20% വർധന.",
+    "hi": "अबू धाबी में 1 जनवरी से नए नियम, किराया अधिकतम 20% तक बढ़ सकता है।",
+    "bn": "আবুধাবিতে ১ জানুয়ারি থেকে নতুন নিয়ম, ভাড়া সর্বোচ্চ ২০% পর্যন্ত বাড়তে পারে।",
+    "search": "abu dhabi rent increase 2027 rental index adrec renewal cap"
+  },
+  "hashtags": ["#AbuDhabi", "#AbuDhabiRent", "#UAE"],
+  "sources": [
+    "https://gulfnews.com/uae/abu-dhabi-rents-could-rise-by-up-to-20-from-january-1-under-new-rules-1.500799456",
+    "https://gulfbusiness.com/en/2026/abu-dhabi/renting-in-abu-dhabi-new-rent-increase-rules-take-effect-january-1/"
+  ]
+}
