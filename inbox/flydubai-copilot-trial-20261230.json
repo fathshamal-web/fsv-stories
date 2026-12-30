@@ -1,0 +1,29 @@
+{
+  "id": "flydubai-copilot-trial-20261230",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "30 Dec",
+  "headline_card": ["FLYDUBAI CO-PILOT", "SENT TO TRIAL", "TERROR CHARGES"],
+  "hook_ml": "ഫ്ലൈദുബായ് വിമാനം തട്ടിയെടുക്കാൻ ശ്രമിച്ചെന്ന കേസിൽ സഹ പൈലറ്റിനെ വിചാരണയ്ക്ക് വിട്ടു.",
+  "beats": [
+    {"card": "Attorney General's order", "text": "UAE Attorney General Dr Hamad Saif Al Shamsi referred the accused co-pilot for criminal trial after the probe ended.", "ml": "അന്വേഷണം പൂർത്തിയായതോടെ യുഎഇ അറ്റോർണി ജനറൽ പ്രതിയെ ക്രിമിനൽ വിചാരണയ്ക്ക് വിട്ടു."},
+    {"card": "Captain lost control", "text": "Prosecutors say his actions made the captain lose control of the plane and hurt the captain, passengers and crew.", "ml": "പ്രതിയുടെ പ്രവൃത്തി കാരണം ക്യാപ്റ്റന് വിമാനത്തിന്റെ നിയന്ത്രണം നഷ്ടമായി, പലർക്കും പരിക്കേറ്റു എന്ന് പ്രോസിക്യൂഷൻ."},
+    {"card": "Crew saved the flight", "text": "The crew took back control and made a safe emergency landing, according to the prosecution.", "ml": "ക്രൂ നിയന്ത്രണം തിരിച്ചുപിടിച്ച് വിമാനം സുരക്ഷിതമായി അടിയന്തരമായി ഇറക്കി."},
+    {"card": "5 charges, incl. hijacking", "text": "Charges include hijacking, attempted murder for a terrorist aim, endangering the aircraft and promoting terrorism.", "ml": "വിമാനം തട്ടിയെടുക്കൽ, ഭീകര ലക്ഷ്യത്തോടെ കൊലപാതക ശ്രമം, ഭീകരവാദ പ്രചാരണം ഉൾപ്പെടെ കുറ്റങ്ങൾ."}
+  ],
+  "question": "SHOULD AIRLINES CHECK PILOTS MORE?",
+  "question_ml": "പൈലറ്റുമാരെ കൂടുതൽ കർശനമായി പരിശോധിക്കണോ?",
+  "caption": {
+    "en": "A flydubai co-pilot accused of trying to hijack his own flight will stand trial in the UAE.\nThe UAE Attorney General referred the case to court after the Public Prosecution finished its investigation. Prosecutors say the accused caused the captain to lose control of the aircraft, injuring the captain and several passengers and crew, before the crew regained control and landed safely. He faces charges including hijacking, attempted murder for a terrorist purpose and promoting terrorism. No trial date has been announced.\nShould airlines check pilots more closely?",
+    "ml": "ഫ്ലൈദുബായ് വിമാനം തട്ടിയെടുക്കാൻ ശ്രമിച്ചെന്ന കേസിൽ സഹ പൈലറ്റ് ഭീകരവാദ കുറ്റങ്ങൾക്ക് വിചാരണ നേരിടും.",
+    "hi": "फ्लाईदुबई विमान हाईजैक की कोशिश के आरोपी को-पायलट पर आतंकवाद के आरोपों में मुकदमा चलेगा।",
+    "bn": "ফ্লাইদুবাই বিমান ছিনতাই চেষ্টার অভিযুক্ত কো-পাইলটের সন্ত্রাসবাদের অভিযোগে বিচার হবে।",
+    "search": "flydubai co-pilot hijacking trial uae attorney general terrorism charges"
+  },
+  "hashtags": ["#flydubai", "#UAE", "#UAENews"],
+  "sources": [
+    "https://gulfnews.com/uae/crime/uae-orders-trial-of-flydubai-hijacking-suspect-over-alleged-terror-plot-1.500800412",
+    "https://www.thenationalnews.com/news/uae/2026/12/30/omani-co-pilot-accused-of-flydubai-hijacking-to-stand-trial-on-terrorism-charges/"
+  ]
+}
