@@ -1,0 +1,29 @@
+{
+  "id": "dubai-nye-roads-metro-20261230",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "30 Dec",
+  "headline_card": ["DUBAI ROADS SHUT", "NYE FROM 4PM", "METRO 44 HOURS"],
+  "hook_ml": "പുതുവത്സര രാവിൽ ബുർജ് ഖലീഫ ഭാഗത്തെ റോഡുകൾ വൈകിട്ട് 4 മുതൽ അടയ്ക്കും.",
+  "beats": [
+    {"card": "4pm closures, Dec 31", "text": "Burj Khalifa Street, Mohammed bin Rashid Boulevard, Al Asayel and lower Financial Centre Street close from 4pm.", "ml": "ബുർജ് ഖലീഫ സ്ട്രീറ്റ്, ബൊളിവാർഡ്, അൽ അസായൽ ഉൾപ്പെടെ റോഡുകൾ വൈകിട്ട് 4 മുതൽ അടയ്ക്കും."},
+    {"card": "Sheikh Zayed Road 11pm", "text": "The stretch from Al Meydan to Trade Centre interchange shuts at 11pm. Al Sukook Street closes at 8pm.", "ml": "ഷെയ്ഖ് സായിദ് റോഡ് അൽ മെയ്ദാൻ മുതൽ ട്രേഡ് സെന്റർ വരെ രാത്രി 11 മുതൽ അടയ്ക്കും."},
+    {"card": "Metro: 44 hours nonstop", "text": "Dubai Metro runs from 5am on December 31 until 1am on January 2. The tram starts at 6am.", "ml": "ഡിസംബർ 31 രാവിലെ 5 മുതൽ ജനുവരി 2 പുലർച്ചെ 1 വരെ മെട്രോ തുടർച്ചയായി ഓടും."},
+    {"card": "Burj Khalifa stop: 5pm", "text": "Burj Khalifa/Dubai Mall Metro station closes at 5pm, or earlier if full. Use Financial Centre or Business Bay.", "ml": "ബുർജ് ഖലീഫ മെട്രോ സ്റ്റേഷൻ വൈകിട്ട് 5ന് അടയ്ക്കും. ഫിനാൻഷ്യൽ സെന്റർ, ബിസിനസ് ബേ ഉപയോഗിക്കാം."}
+  ],
+  "question": "WHERE ARE YOU WATCHING THE FIREWORKS?",
+  "question_ml": "പുതുവത്സര വെടിക്കെട്ട് നിങ്ങൾ എവിടെ നിന്ന് കാണും?",
+  "caption": {
+    "en": "Heading to Burj Khalifa on New Year's Eve? Roads around Downtown Dubai start closing at 4pm on December 31.\nSheikh Zayed Road between Al Meydan and Trade Centre interchange closes at 11pm. Dubai Metro runs nonstop for 44 hours from 5am on December 31, but Burj Khalifa/Dubai Mall station shuts at 5pm or earlier if it fills up. Around 20,000 parking spaces are available in the Emaar area, with free buses from Al Wasl Club, Al Kifaf and GDRFA.\nAre you driving or taking the Metro?",
+    "ml": "ദുബായ് പുതുവത്സര രാവ്: റോഡുകൾ വൈകിട്ട് 4 മുതൽ അടയ്ക്കും, മെട്രോ 44 മണിക്കൂർ ഓടും.",
+    "hi": "दुबई नए साल की रात: शाम 4 बजे से सड़कें बंद, मेट्रो 44 घंटे लगातार चलेगी।",
+    "bn": "দুবাই নববর্ষের রাত: বিকেল ৪টা থেকে রাস্তা বন্ধ, মেট্রো চলবে টানা ৪৪ ঘণ্টা।",
+    "search": "dubai new year eve road closures burj khalifa metro timings 44 hours sheikh zayed road 2027"
+  },
+  "hashtags": ["#Dubai", "#NewYearsEve", "#DubaiMetro"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-burj-khalifa-metro-parking-road-closures",
+    "https://gulfnews.com/uae/transport/heading-to-burj-khalifa-on-new-years-eve-these-dubai-roads-will-close-from-4pm-1.500799426"
+  ]
+}
