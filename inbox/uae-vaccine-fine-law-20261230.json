@@ -1,0 +1,30 @@
+{
+  "id": "uae-vaccine-fine-law-20261230",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "30 Dec",
+  "headline_card": ["DH20,000 FINE", "SKIP KIDS' JABS", "NEW UAE LAW"],
+  "hook_ml": "കുട്ടികൾക്ക് നിർബന്ധിത വാക്സിൻ നൽകിയില്ലെങ്കിൽ മാതാപിതാക്കൾക്ക് 20,000 ദിർഹം വരെ പിഴ.",
+  "beats": [
+    {"card": "Federal Law No. 5 of 2026", "text": "The new UAE law on fighting communicable diseases came into force on 13 December.", "ml": "പകർച്ചവ്യാധി തടയാനുള്ള പുതിയ ഫെഡറൽ നിയമം ഡിസംബർ 13 മുതൽ നിലവിൽ വന്നു."},
+    {"card": "Dh5,000 to Dh20,000", "text": "Parents or guardians who refuse or neglect a child's required vaccines face a fine in this range.", "ml": "കുട്ടിയുടെ നിർബന്ധിത വാക്സിൻ നിഷേധിക്കുകയോ മറക്കുകയോ ചെയ്താൽ 5,000 മുതൽ 20,000 ദിർഹം വരെ പിഴ."},
+    {"card": "National programme is free", "text": "Vaccines on the national immunisation programme cost nothing, and schools must keep yearly records.", "ml": "ദേശീയ വാക്സിനേഷൻ പദ്ധതിയിലെ വാക്സിനുകൾ സൗജന്യമാണ്. സ്കൂളുകൾ എല്ലാ വർഷവും രേഖ സൂക്ഷിക്കണം."},
+    {"card": "Rules due within 6 months", "text": "The Cabinet has six months from 13 December to issue the detailed rules for the law.", "ml": "വിശദമായ ചട്ടങ്ങൾ ആറ് മാസത്തിനുള്ളിൽ കാബിനറ്റ് പുറത്തിറക്കും."}
+  ],
+  "question": "ARE YOUR KIDS' JABS UP TO DATE?",
+  "question_ml": "നിങ്ങളുടെ കുട്ടികളുടെ വാക്സിൻ എല്ലാം കൃത്യമാണോ?",
+  "caption": {
+    "en": "Skipping your child's mandatory vaccines in the UAE can now cost Dh5,000 to Dh20,000.\nFederal Law No. 5 of 2026 on communicable diseases took effect on 13 December. Vaccines on the national programme are free, and schools must keep yearly vaccination records for every student.\nHave you checked your child's vaccine card?",
+    "ml": "കുട്ടികളുടെ നിർബന്ധിത വാക്സിൻ മുടക്കിയാൽ യുഎഇയിൽ 20,000 ദിർഹം വരെ പിഴ.",
+    "hi": "यूएई में बच्चों के ज़रूरी टीके न लगवाने पर माता-पिता पर 20,000 दिरहम तक जुर्माना।",
+    "bn": "ইউএইতে শিশুদের বাধ্যতামূলক টিকা না দিলে বাবা-মায়ের ২০,০০০ দিরহাম পর্যন্ত জরিমানা।",
+    "search": "uae vaccination law fine parents 20000 dirham federal law 5 2026 communicable diseases"
+  },
+  "hashtags": ["#UAE", "#UAELaw", "#Vaccination"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/new-uae-law-fine-parents-skip-kids-mandatory-vaccinations",
+    "https://www.dubaistandard.com/new-uae-law-parents-face-fines-of-up-to-dh20000-for-failing-to-vaccinate-children/",
+    "https://gulfnews.com/uae/uae-draft-law-proposes-tougher-penalties-for-vaccination-neglect-1.500471119"
+  ]
+}
