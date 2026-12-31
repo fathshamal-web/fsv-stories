@@ -1,0 +1,32 @@
+{
+  "id": "jj-gabriel-real-madrid-20261231",
+  "type": "local_identity",
+  "breaking": false,
+  "league": "Transfers",
+  "date": "31 Dec",
+  "slots": {"club": "Real Madrid"},
+  "hook": 2,
+  "hook_ml": "മാൻ യുണൈറ്റഡിന്റെ 16 വയസ്സുകാരൻ ജെജെ ഗബ്രിയേൽ റയൽ മാഡ്രിഡിലേക്ക്.",
+  "beats": [
+    {"card": "Here we go", "text": "Fabrizio Romano says Real Madrid and Man Utd have agreed the deal for 16-year-old JJ Gabriel.", "ml": "റയലും യുണൈറ്റഡും ധാരണയിലെത്തിയെന്ന് ഫാബ്രിസിയോ റൊമാനോ."},
+    {"card": "Joins on 1 January", "text": "He becomes a Real Madrid player from 1 January 2027. No official announcement yet.", "ml": "ജനുവരി 1 മുതൽ റയൽ താരം. ഔദ്യോഗിക പ്രഖ്യാപനം ഇനിയും വന്നിട്ടില്ല."},
+    {"card": "Fee + sell-on clause", "text": "United reportedly get a fee above the roughly £300,000 training compensation, plus a sell-on clause.", "ml": "യുണൈറ്റഡിന് വലിയ തുകയും ഭാവി വിൽപ്പനയിൽ ഒരു പങ്കും ലഭിക്കുമെന്ന് റിപ്പോർട്ട്."},
+    {"card": "Beat Barca, Bayern, PSG", "text": "He joined United at 10 in 2020 and picked Madrid over Barcelona, Bayern and PSG.", "ml": "10-ആം വയസ്സിൽ യുണൈറ്റഡിലെത്തി. ബാഴ്സ, ബയേൺ, പിഎസ്ജി എന്നിവരെ തള്ളി റയൽ തിരഞ്ഞെടുത്തു."}
+  ],
+  "question": "BIG LOSS FOR UNITED?",
+  "question_ml": "യുണൈറ്റഡിന് ഇത് വലിയ നഷ്ടമാണോ?",
+  "caption": {
+    "en": "Every Malayali Real Madrid fan needs to see this.\nMan Utd's 16-year-old JJ Gabriel is joining Real Madrid from 1 January, with Fabrizio Romano giving his here we go. United reportedly get a fee above training compensation plus a sell-on clause. No official announcement yet.\nBig loss for United, or right move for the kid?",
+    "ml": "മാൻ യുണൈറ്റഡിന്റെ 16 വയസ്സുകാരൻ ജെജെ ഗബ്രിയേൽ ജനുവരി 1 മുതൽ റയൽ മാഡ്രിഡിൽ.",
+    "hi": "मैन यूनाइटेड के 16 साल के जेजे गेब्रियल 1 जनवरी से रियल मैड्रिड में।",
+    "bn": "ম্যান ইউনাইটেডের ১৬ বছরের জেজে গ্যাব্রিয়েল ১ জানুয়ারি থেকে রিয়াল মাদ্রিদে।",
+    "search": "JJ Gabriel Real Madrid, Man Utd wonderkid transfer, Fabrizio Romano here we go"
+  },
+  "hashtags": ["#RealMadrid", "#ManUtd", "#HereWeGo"],
+  "sources": [
+    "https://football365.com/news/man-utd-romano-reveals-here-we-go-first-2027-transfer-real-madrid-deal-signed",
+    "https://www.aol.co.uk/articles/jj-gabriel-manchester-united-bank-163343000.html",
+    "https://www.goal.com/en/news/real-madrid-settle-manchester-united-row-over-jj-gabriel-with-special-agreement/blt76fc0778dcc871fc",
+    "https://www.si.com/soccer/jj-gabriel-confirms-man-utd-exit-emotional-message-real-madrid-transfer"
+  ]
+}
