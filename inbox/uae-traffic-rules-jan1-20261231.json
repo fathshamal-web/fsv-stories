@@ -1,0 +1,29 @@
+{
+  "id": "uae-traffic-rules-jan1-20261231",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "31 Dec",
+  "headline_card": ["NEW TRAFFIC RULES", "FROM JAN 1"],
+  "hook_ml": "നാളെ, ജനുവരി 1 മുതൽ യുഎഇയിൽ പുതിയ ട്രാഫിക് നിയമങ്ങൾ.",
+  "beats": [
+    {"card": "Max 9 hours in 24", "text": "Drivers may not drive more than nine hours within any 24-hour period.", "ml": "24 മണിക്കൂറിനുള്ളിൽ 9 മണിക്കൂറിൽ കൂടുതൽ വാഹനം ഓടിക്കാൻ പാടില്ല."},
+    {"card": "E-scooter permit: age 15", "text": "Permits for e-scooters and e-bikes need applicants aged 15 or over, valid for three years.", "ml": "ഇ-സ്കൂട്ടർ, ഇ-ബൈക്ക് പെർമിറ്റിന് കുറഞ്ഞ പ്രായം 15. കാലാവധി 3 വർഷം."},
+    {"card": "Kids 4 and under: rear seat", "text": "Children aged four and under must ride in an approved child seat in the back.", "ml": "4 വയസ്സും അതിൽ താഴെയുമുള്ള കുട്ടികൾ പിൻസീറ്റിൽ ചൈൽഡ് സീറ്റിൽ ഇരിക്കണം."},
+    {"card": "Licence expired 10+ years", "text": "A licence left expired for more than 10 years needs theory and road tests again before renewal.", "ml": "10 വർഷത്തിലധികം പുതുക്കാത്ത ലൈസൻസിന് വീണ്ടും തിയറി, റോഡ് ടെസ്റ്റുകൾ വേണം."}
+  ],
+  "question": "WHICH RULE HITS YOU?",
+  "question_ml": "ഇതിൽ ഏത് നിയമമാണ് നിങ്ങളെ ബാധിക്കുന്നത്?",
+  "caption": {
+    "en": "New UAE traffic rules start tomorrow, January 1, 2027.\nUnder Cabinet Decision No. 174 of 2026, driving is capped at nine hours in 24, e-scooter and e-bike permits need applicants aged 15 or over, children aged four and under must sit in a rear child seat, and licences expired over 10 years need fresh tests. Which rule affects you most?",
+    "ml": "ജനുവരി 1 മുതൽ യുഎഇയിൽ പുതിയ ട്രാഫിക് നിയമങ്ങൾ നിലവിൽ വരും.",
+    "hi": "1 जनवरी से यूएई में नए ट्रैफिक नियम लागू होंगे।",
+    "bn": "১ জানুয়ারি থেকে ইউএইতে নতুন ট্রাফিক নিয়ম চালু হবে।",
+    "search": "uae new traffic rules january 1 2027 e-scooter age 15 child seat nine hours driving licence"
+  },
+  "hashtags": ["#UAE", "#UAETraffic", "#UAENews"],
+  "sources": [
+    "https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272",
+    "https://www.khaleejtimes.com/uae/transport/new-traffic-rules-2027-what-changes-for-drivers-e-scooter-riders"
+  ]
+}
