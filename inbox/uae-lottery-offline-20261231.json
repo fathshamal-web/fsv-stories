@@ -1,0 +1,29 @@
+{
+  "id": "uae-lottery-offline-20261231",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "31 Dec",
+  "headline_card": ["UAE LOTTERY", "OFFLINE FOR WEEKS"],
+  "hook_ml": "യുഎഇ ലോട്ടറി പ്ലാറ്റ്ഫോം ആഴ്ചകളോളം ഓഫ്‌ലൈൻ.",
+  "beats": [
+    {"card": "Potential security issue", "text": "The UAE Lottery took its platform offline as a precaution after spotting a potential security issue.", "ml": "സുരക്ഷാ പ്രശ്നം സംശയിച്ചതിനെ തുടർന്ന് മുൻകരുതലായി പ്ലാറ്റ്ഫോം ഓഫ്‌ലൈൻ ആക്കി."},
+    {"card": "Several weeks", "text": "The operator says the work will take several weeks and has given no date for draws to restart.", "ml": "പ്രവർത്തനം ആഴ്ചകളെടുക്കും. നറുക്കെടുപ്പ് എന്ന് തുടങ്ങുമെന്ന് പറഞ്ഞിട്ടില്ല."},
+    {"card": "Balances honoured in full", "text": "All customer balances will be honoured in full, and the regulator GCGRA is being kept informed.", "ml": "എല്ലാ ഉപഭോക്താക്കളുടെയും ബാലൻസ് പൂർണമായി നൽകും. റെഗുലേറ്ററായ GCGRA-യെ അറിയിക്കുന്നുണ്ട്."},
+    {"card": "Dec 26 and Dec 30 draws", "text": "Two Lucky Day draws, on December 26 and December 30, were already postponed.", "ml": "ഡിസംബർ 26, 30 തീയതികളിലെ രണ്ട് ലക്കി ഡേ നറുക്കെടുപ്പുകൾ നേരത്തെ മാറ്റിവച്ചിരുന്നു."}
+  ],
+  "question": "DO YOU PLAY UAE LOTTERY?",
+  "question_ml": "നിങ്ങൾ യുഎഇ ലോട്ടറി എടുക്കാറുണ്ടോ?",
+  "caption": {
+    "en": "UAE Lottery draws are on hold for several weeks.\nThe operator took its platform offline as a precaution over a potential security issue, says all customer balances will be honoured in full and is keeping the GCGRA regulator informed. No restart date yet. Do you have tickets waiting?",
+    "ml": "സുരക്ഷാ പ്രശ്നം കാരണം യുഎഇ ലോട്ടറി ആഴ്ചകളോളം ഓഫ്‌ലൈൻ.",
+    "hi": "सुरक्षा समस्या के कारण यूएई लॉटरी कई हफ्तों तक बंद रहेगी।",
+    "bn": "নিরাপত্তা সমস্যার কারণে ইউএই লটারি কয়েক সপ্তাহ বন্ধ থাকবে।",
+    "search": "uae lottery offline security issue lucky day draw postponed balances gcgra"
+  },
+  "hashtags": ["#UAELottery", "#UAE", "#UAENews"],
+  "sources": [
+    "https://www.khaleejtimes.com/uae/uae-lottery-platform-taken-offline-precaution-potential-security-issue",
+    "https://gulfnews.com/uae/uae-lottery-draws-to-be-on-hold-for-weeks-after-potential-security-issue-what-players-need-to-know-1.500801873"
+  ]
+}
