@@ -1,0 +1,52 @@
+{
+  "id": "rak-record-firework-shell-20270101",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "1 Jan",
+  "headline_card": [
+    "RAK WORLD RECORD",
+    "1,500 KG FIREWORK"
+  ],
+  "hook_ml": "1,500 കിലോ ഭാരമുള്ള പടക്കവുമായി റാസൽഖൈമയ്ക്ക് ലോക റെക്കോർഡ്.",
+  "beats": [
+    {
+      "card": "1,500 kg shell",
+      "text": "At midnight RAK launched a 1,500 kg shell, confirmed by Guinness as the largest aerial firework shell.",
+      "ml": "അർധരാത്രി റാസൽഖൈമ 1,500 കിലോയുടെ പടക്കം ആകാശത്തേക്ക് വിട്ടു. ഗിന്നസ് റെക്കോർഡ് സ്ഥിരീകരിച്ചു."
+    },
+    {
+      "card": "Old record: 1,268 kg",
+      "text": "It beat the 1,268 kg shell launched in Colorado, USA, in February 2020 by more than 230 kg.",
+      "ml": "2020ൽ അമേരിക്കയിലെ കൊളറാഡോയിലെ 1,268 കിലോ റെക്കോർഡാണ് തകർത്തത്."
+    },
+    {
+      "card": "4,000 drones · 15 min",
+      "text": "The 15-minute New Horizons show used 4,000 drones and fireworks along 5 km of Marjan Beach.",
+      "ml": "15 മിനിറ്റ് ഷോയിൽ 4,000 ഡ്രോണുകൾ, മർജാൻ ബീച്ചിൽ 5 കി.മീ നീളത്തിൽ."
+    },
+    {
+      "card": "15th Guinness title",
+      "text": "It is the 15th Guinness World Records title set at RAK's New Year's Eve celebrations.",
+      "ml": "റാസൽഖൈമയുടെ പുതുവത്സര ആഘോഷത്തിലെ 15ാമത്തെ ഗിന്നസ് റെക്കോർഡാണിത്."
+    }
+  ],
+  "question": "DID YOU WATCH IT LIVE?",
+  "question_ml": "നിങ്ങൾ ഇത് നേരിട്ട് കണ്ടോ?",
+  "caption": {
+    "en": "Ras Al Khaimah opened 2027 with a new world record.\nA 1,500 kg shell was confirmed by Guinness as the largest aerial firework shell, beating the 1,268 kg record from Colorado in 2020. It is RAK's 15th Guinness title from New Year's Eve, alongside a 4,000-drone show on Marjan Beach. Where did you watch the fireworks?",
+    "ml": "1,500 കിലോ പടക്കവുമായി റാസൽഖൈമയ്ക്ക് പുതിയ ഗിന്നസ് റെക്കോർഡ്.",
+    "hi": "1,500 किलो के आतिशबाज़ी गोले से रास अल खैमाह ने नया गिनीज़ रिकॉर्ड बनाया।",
+    "bn": "১,৫০০ কেজির আতশবাজি শেলে রাস আল খাইমাহর নতুন গিনেস রেকর্ড।",
+    "search": "ras al khaimah guinness world record largest firework shell new year 2027 marjan drones"
+  },
+  "hashtags": [
+    "#RasAlKhaimah",
+    "#NewYear2027",
+    "#UAE"
+  ],
+  "sources": [
+    "https://gulfnews.com/uae/ras-al-khaimah-rings-in-2027-with-record-breaking-1500kg-firework-1.500802100",
+    "https://www.emirates247.com/uae/ras-al-khaimah-welcomes-2027-with-a-new-guinness-world-record-title-for-the-largest-aerial-firework-shell/9454"
+  ]
+}
