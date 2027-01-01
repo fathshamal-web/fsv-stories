@@ -1,0 +1,32 @@
+{
+  "id": "al-nassr-al-hilal-0-1-20270101",
+  "type": "hidden_reason",
+  "breaking": false,
+  "league": "Saudi Pro League",
+  "date": "1 Jan",
+  "score": "Al Nassr 0-1 Al Hilal",
+  "slots": {"club": "Al Nassr"},
+  "hook": 0,
+  "hook_ml": "റിയാദ് ഡെർബിയിൽ റൊണാൾഡോയുടെ അൽ നസറിന് തോൽവി.",
+  "beats": [
+    {"card": "Al Nassr 0-1 Al Hilal", "text": "Al Hilal won the Riyadh derby 1-0 away at Al Nassr on New Year's Day.", "ml": "പുതുവർഷ ദിനത്തിൽ അൽ ഹിലാൽ 1-0ന് അൽ നസറിനെ തോൽപ്പിച്ചു."},
+    {"card": "Mandash · 29'", "text": "Sultan Mandash scored the only goal on 29 minutes, just six minutes after coming on for Gabriel Martinelli.", "ml": "പകരക്കാരനായി ഇറങ്ങി ആറ് മിനിറ്റിനുള്ളിൽ സുൽത്താൻ മന്ദാഷിന്റെ ഗോൾ."},
+    {"card": "Ronaldo · 6 shots", "text": "Ronaldo had six shots, two on target, but no goal. He was taken off in the 83rd minute.", "ml": "റൊണാൾഡോയ്ക്ക് ആറ് ഷോട്ടുകൾ, പക്ഷേ ഗോളില്ല. 83ആം മിനിറ്റിൽ പിൻവലിച്ചു."},
+    {"card": "Six points behind", "text": "Al Hilal now lead on 46 points, six clear of second-placed Al Nassr. Ronaldo stays on 992 career goals.", "ml": "ഇപ്പോൾ അൽ ഹിലാലിനേക്കാൾ ആറ് പോയിന്റ് പിന്നിലാണ് അൽ നസർ."}
+  ],
+  "question": "CAN AL NASSR STILL WIN IT?",
+  "question_ml": "അൽ നസറിന് ഇനിയും ലീഗ് നേടാനാകുമോ?",
+  "caption": {
+    "en": "Ronaldo's Al Nassr lose the Riyadh derby and fall six points behind.\nSub Sultan Mandash scored on 29 minutes for Al Hilal. Ronaldo had six shots but stays on 992 career goals and was taken off on 83 minutes. Can Al Nassr still win the league?",
+    "ml": "റിയാദ് ഡെർബിയിൽ അൽ ഹിലാലിനോട് 1-0ന് തോറ്റ് അൽ നസർ ആറ് പോയിന്റ് പിന്നിൽ.",
+    "hi": "रियाद डर्बी में अल हिलाल ने अल नस्र को 1-0 से हराया।",
+    "bn": "রিয়াদ ডার্বিতে আল হিলালের কাছে ১-০ গোলে হারল আল নাসর।",
+    "search": "al nassr al hilal 0-1 riyadh derby ronaldo mandash saudi pro league"
+  },
+  "hashtags": ["#Ronaldo", "#AlNassr", "#AlHilal"],
+  "sources": [
+    "https://3news.com/sports/football/al-nassr-al-hilal-ronaldo-taken-off-six-points-behind",
+    "https://heavy.com/sports/soccer/cristiano-ronaldo-starts-2027-with-the-wrong-foot/",
+    "https://www.101greatgoals.com/football/al-nassr-al-hilal-report-result-goals-video-highlights-mandash-goal-cristiano-ronaldo/"
+  ]
+}
