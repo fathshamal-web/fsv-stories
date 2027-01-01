@@ -1,0 +1,29 @@
+{
+  "id": "uae-rain-thunder-alert-20270101",
+  "type": "uae_weather",
+  "breaking": false,
+  "league": "UAE Weather",
+  "date": "1 Jan",
+  "headline_card": ["RAIN ALERT", "THUNDER, LIGHTNING", "FRI AND SAT"],
+  "hook_ml": "പുതുവർഷത്തിൽ മഴ മുന്നറിയിപ്പ്. ഇടിയും മിന്നലും സാധ്യത.",
+  "beats": [
+    {"card": "NCM alert · today", "text": "NCM has issued an alert for rain, thunder and lightning over coastal, northern and eastern areas.", "ml": "തീരദേശ, വടക്ക്, കിഴക്ക് ഭാഗങ്ങളിൽ മഴയ്ക്കും ഇടിമിന്നലിനും NCM മുന്നറിയിപ്പ്."},
+    {"card": "8.8°C · Jebel Jais", "text": "The lowest reading in the UAE on Friday was 8.8°C on Jebel Jais, Ras Al Khaimah, at 12:45am.", "ml": "ജബൽ ജൈസിൽ രാത്രി 12:45ന് 8.8 ഡിഗ്രി. ഇന്ന് രാജ്യത്തെ ഏറ്റവും കുറഞ്ഞ താപനില."},
+    {"card": "Saturday · colder", "text": "Saturday: rain chance in some northern and eastern areas, temperatures falling, winds up to 45 km/h.", "ml": "ശനിയാഴ്ച വടക്കും കിഴക്കും മഴ സാധ്യത. തണുപ്പ് കൂടും, കാറ്റ് 45 കി.മീ വരെ."},
+    {"card": "Arabian Gulf · very rough", "text": "Seas rough to very rough in the Arabian Gulf, moderate to rough in the Oman Sea. Take care at the beach.", "ml": "അറേബ്യൻ ഗൾഫിൽ കടൽ വളരെ പ്രക്ഷുബ്ധം. ബീച്ചിൽ ശ്രദ്ധിക്കുക."}
+  ],
+  "question": "READY FOR THE COLD?",
+  "question_ml": "തണുപ്പിന് റെഡിയാണോ?",
+  "caption": {
+    "en": "Rain, thunder and lightning alert across the UAE on New Year's Day.\nNCM warns coastal, northern and eastern areas today, with more rain chances and colder air on Saturday. Jebel Jais dropped to 8.8°C overnight and the Arabian Gulf is rough to very rough.\nIs it raining where you are?",
+    "ml": "യുഎഇയിൽ മഴയും ഇടിമിന്നലും, ശനിയാഴ്ച തണുപ്പ് കൂടും.",
+    "hi": "यूएई में बारिश और बिजली की चेतावनी, शनिवार को और ठंड.",
+    "bn": "আমিরাতে বৃষ্টি ও বজ্রপাতের সতর্কতা, শনিবার আরও ঠান্ডা.",
+    "search": "uae weather today rain alert ncm jebel jais cold"
+  },
+  "hashtags": ["#UAEWeather", "#UAERain", "#NCM"],
+  "sources": [
+    "https://gulfnews.com/uae/weather/uae-weather-rain-hits-jebel-jais-temperatures-set-to-fall-further-on-saturday-1.500802458",
+    "https://www.thenationalnews.com/news/uae/2027/01/01/uae-weather-rain-thunder-and-lightning-forecast-in-northern-and-eastern-areas/"
+  ]
+}
