@@ -1,0 +1,30 @@
+{
+  "id": "dubai-debris-nad-al-sheba-20270102",
+  "type": "uae_news",
+  "breaking": true,
+  "league": "UAE News",
+  "date": "2 Jan",
+  "headline_card": ["DEBRIS HITS", "DUBAI BUILDING", "1 DEAD, 2 INJURED"],
+  "hook_ml": "ദുബായ് നാദ് അൽ ഷിബയിൽ വ്യോമപ്രതിരോധ അവശിഷ്ടം കെട്ടിടത്തിൽ വീണ് ഒരു ഇന്ത്യക്കാരൻ മരിച്ചു.",
+  "beats": [
+    {"card": "Nad Al Sheba · Saturday", "text": "Debris from an air defence interception fell on a building in Dubai's Nad Al Sheba area on Saturday morning.", "ml": "ശനിയാഴ്ച രാവിലെ വ്യോമപ്രതിരോധ തടയലിന്റെ അവശിഷ്ടം നാദ് അൽ ഷിബയിലെ ഒരു കെട്ടിടത്തിൽ വീണു."},
+    {"card": "1 dead · 2 injured", "text": "Dubai Media Office said an Indian national was killed and two other people were injured and treated.", "ml": "ഒരു ഇന്ത്യക്കാരൻ മരിച്ചു, രണ്ട് പേർക്ക് പരിക്കേറ്റു, അവർക്ക് ചികിത്സ നൽകി എന്ന് ദുബായ് മീഡിയ ഓഫീസ് അറിയിച്ചു."},
+    {"card": "Indian help · 800 46342", "text": "The Indian consulate in Dubai offered condolences. Indians in the UAE can call 800 46342 for help.", "ml": "ഇന്ത്യൻ കോൺസുലേറ്റ് അനുശോചനം അറിയിച്ചു. സഹായത്തിന് 800 46342 എന്ന നമ്പറിൽ വിളിക്കാം."},
+    {"card": "Do not touch or film", "text": "Authorities ask residents not to touch or film debris, and to report it with the exact location.", "ml": "അവശിഷ്ടങ്ങൾ തൊടരുത്, ഫോട്ടോ എടുക്കരുത്. കൃത്യമായ സ്ഥലം സഹിതം അധികൃതരെ അറിയിക്കുക."}
+  ],
+  "question": "ARE YOUR FAMILY SAFE?",
+  "question_ml": "നിങ്ങളും കുടുംബവും സുരക്ഷിതരാണോ?",
+  "caption": {
+    "en": "Debris from an air defence interception hit a building in Dubai's Nad Al Sheba, killing one Indian national.\nDubai Media Office said two other people were injured and received medical care. The Indian consulate in Dubai offered condolences and said it is working with local authorities; Indians in the UAE can call 800 46342. Authorities ask residents to move indoors during alerts, stay away from windows, and never touch or film debris. Please follow only official updates. Are you and your family safe?",
+    "ml": "ദുബായ് നാദ് അൽ ഷിബയിൽ അവശിഷ്ടം വീണ് ഒരു ഇന്ത്യക്കാരൻ മരിച്ചു, രണ്ട് പേർക്ക് പരിക്ക്.",
+    "hi": "दुबई के नाद अल शेबा में मलबा गिरने से एक भारतीय की मौत, दो घायल।",
+    "bn": "দুবাইয়ের নাদ আল শেবায় ধ্বংসাবশেষ পড়ে একজন ভারতীয় নিহত, দুজন আহত।",
+    "search": "dubai nad al sheba debris building indian killed two injured interception january 2"
+  },
+  "hashtags": ["#Dubai", "#UAENews", "#StaySafe"],
+  "sources": [
+    "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/",
+    "https://www.dubaieye1038.com/news/local/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/",
+    "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094"
+  ]
+}
