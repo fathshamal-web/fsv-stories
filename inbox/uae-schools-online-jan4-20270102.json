@@ -1,0 +1,38 @@
+{
+  "id": "uae-schools-online-jan4-20270102",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE",
+  "date": "2 Jan",
+  "headline_card": ["UAE SCHOOLS", "GO ONLINE", "FROM MONDAY"],
+  "hook_ml": "തിങ്കളാഴ്ച മുതൽ യുഎഇയിലെ എല്ലാ സ്കൂളുകളിലും ഓൺലൈൻ പഠനം.",
+  "beats": [
+    {"card": "Distance learning · 4 Jan",
+     "text": "All nurseries, public and private schools and universities in the UAE move to distance learning from Monday, 4 January.",
+     "ml": "ജനുവരി 4 തിങ്കൾ മുതൽ നഴ്സറി, സ്കൂൾ, യൂണിവേഴ്സിറ്റി എല്ലാം ഓൺലൈൻ."},
+    {"card": "Two ministries announce",
+     "text": "The Ministry of Education and the Higher Education Ministry made the call. Pupils were due back after winter break.",
+     "ml": "വിദ്യാഭ്യാസ മന്ത്രാലയങ്ങളുടെ തീരുമാനം. അവധി കഴിഞ്ഞ് തിരിച്ചെത്താനിരിക്കെയാണ് മാറ്റം."},
+    {"card": "KHDA · weekly review",
+     "text": "Dubai's KHDA confirmed it for private schools and will review the situation every week. No end date yet.",
+     "ml": "ദുബായിൽ KHDA സ്ഥിരീകരിച്ചു. എല്ലാ ആഴ്ചയും സ്ഥിതി വിലയിരുത്തും. അവസാന തീയതി ഇല്ല."},
+    {"card": "Global Village closed",
+     "text": "Dubai Holding closed Global Village, Dubai Parks and Resorts and Wild Wadi from Saturday until further notice.",
+     "ml": "ഗ്ലോബൽ വില്ലേജ്, ദുബായ് പാർക്ക്സ്, വൈൽഡ് വാദി എന്നിവ അടുത്ത അറിയിപ്പ് വരെ അടച്ചു."}
+  ],
+  "question": "ARE YOUR KIDS READY FOR ONLINE CLASS?",
+  "question_ml": "കുട്ടികൾ ഓൺലൈൻ ക്ലാസിന് തയ്യാറാണോ?",
+  "caption": {
+    "en": "UAE schools switch to distance learning from Monday, 4 January.\nThe Education ministries say all nurseries, public and private schools and universities will study remotely. Dubai's KHDA will review it weekly. Global Village, Dubai Parks and Resorts and Wild Wadi are also closed until further notice.\nHas your school sent the online timetable yet?",
+    "ml": "ജനുവരി 4 മുതൽ യുഎഇയിലെ എല്ലാ സ്കൂളുകളിലും ഓൺലൈൻ പഠനം.",
+    "hi": "4 जनवरी से यूएई के सभी स्कूलों में ऑनलाइन पढ़ाई.",
+    "bn": "৪ জানুয়ারি থেকে ইউএই-র সব স্কুলে অনলাইন ক্লাস.",
+    "search": "UAE schools distance learning January 4 KHDA online classes Global Village closed"
+  },
+  "hashtags": ["#UAE", "#UAESchools", "#Dubai"],
+  "sources": [
+    "https://www.thenationalnews.com/news/uae/2027/01/02/uae-schools-distance-learning-from-january-4-us-iran-war/",
+    "https://gulfnews.com/uae/dubai/uae-announces-closures-and-event-postponements-full-list-of-affected-venues-and-events-1.500803495",
+    "https://www.emirates247.com/uae/global-village-dubai-parks-and-resorts-and-wild-wadi-water-park-to-remain-closed-from-january-2-until-further-notice/9514"
+  ]
+}
