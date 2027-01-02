@@ -1,0 +1,39 @@
+{
+  "id": "uae-condemns-iran-13-injured-20270102",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE",
+  "date": "2 Jan",
+  "headline_card": ["UAE CONDEMNS IRAN", "1 DEAD, 13 INJURED", "RIGHT TO RESPOND"],
+  "hook_ml": "ഇറാൻ ആക്രമണം: ഒരാൾ മരിച്ചു, 13 പേർക്ക് പരിക്ക്. ശക്തമായി അപലപിച്ച് യുഎഇ.",
+  "beats": [
+    {"card": "Foreign Ministry statement",
+     "text": "The UAE Foreign Ministry says one Indian national was killed and 13 people were injured on Saturday.",
+     "ml": "ഒരു ഇന്ത്യക്കാരൻ മരിച്ചു, 13 പേർക്ക് പരിക്കേറ്റു എന്ന് വിദേശകാര്യ മന്ത്രാലയം."},
+    {"card": "13 injured · 3 nationalities",
+     "text": "The injured are Indian, Pakistani and Nepalese nationals, with injuries from serious to minor.",
+     "ml": "പരിക്കേറ്റവർ ഇന്ത്യ, പാകിസ്ഥാൻ, നേപ്പാൾ സ്വദേശികൾ. ചിലരുടെ പരിക്ക് ഗുരുതരം."},
+    {"card": "Missiles intercepted",
+     "text": "The ministry says Iranian ballistic missiles were shot down by air defence. It called it a dangerous escalation.",
+     "ml": "ബാലിസ്റ്റിക് മിസൈലുകൾ വ്യോമപ്രതിരോധം തകർത്തു. ഇത് അപകടകരമായ നീക്കമെന്ന് യുഎഇ."},
+    {"card": "Iran held responsible",
+     "text": "The UAE holds Iran fully responsible and says it keeps its full right to respond.",
+     "ml": "പൂർണ ഉത്തരവാദിത്തം ഇറാനെന്ന് യുഎഇ. തിരിച്ചടിക്കാൻ അവകാശമുണ്ടെന്നും പ്രസ്താവന."}
+  ],
+  "question": "STAY SAFE. FOLLOW OFFICIAL ALERTS",
+  "question_ml": "സുരക്ഷിതരായിരിക്കൂ. ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം പിന്തുടരൂ.",
+  "caption": {
+    "en": "UAE says Iranian attacks killed one and injured 13, and it reserves the right to respond.\nThe Foreign Ministry named the injured as Indian, Pakistani and Nepalese nationals. Residents are asked not to film interceptions or debris and to follow only official channels.\nAre you and your family getting the official phone alerts?",
+    "ml": "ഇറാൻ ആക്രമണത്തിൽ ഒരാൾ മരിച്ചു, 13 പേർക്ക് പരിക്ക്. ശക്തമായി അപലപിച്ച് യുഎഇ.",
+    "hi": "ईरानी हमले में एक की मौत, 13 घायल. यूएई ने कड़ी निंदा की.",
+    "bn": "ইরানি হামলায় একজন নিহত, ১৩ জন আহত. কড়া নিন্দা জানাল ইউএই.",
+    "search": "UAE Iran attack condemn injured Dubai missile Foreign Ministry"
+  },
+  "hashtags": ["#UAE", "#Dubai", "#UAENews"],
+  "sources": [
+    "https://gulfnews.com/uae/abu-dhabi/uae-condemns-iranian-aggression-after-one-killed-13-injured-warns-of-response-1.500803334",
+    "https://www.khaleejtimes.com/world/mena/uae-condemns-unprovoked-iranian-aggression-january-2-2027",
+    "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094",
+    "https://www.thenationalnews.com/news/uae/2027/01/02/uae-warns-public-against-sharing-images-of-missile-interceptions-and-falling-debris/"
+  ]
+}
