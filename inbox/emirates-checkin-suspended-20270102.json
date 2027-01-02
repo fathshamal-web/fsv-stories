@@ -1,0 +1,32 @@
+{
+  "id": "emirates-checkin-suspended-20270102",
+  "type": "uae_news",
+  "breaking": true,
+  "league": "UAE News",
+  "date": "2 Jan",
+  "headline_card": ["EMIRATES CHECK-IN", "SUSPENDED IN DUBAI", "CHECK FLIGHT FIRST"],
+  "hook_ml": "ദുബായിൽ നിന്നുള്ള എമിറേറ്റ്സ് ചെക്ക്-ഇൻ താൽക്കാലികമായി നിർത്തി. എയർപോർട്ടിലേക്ക് പോകും മുമ്പ് ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് നോക്കുക.",
+  "beats": [
+    {"card": "MoI alert · 4:23am", "text": "The Interior Ministry sent a missile threat alert to phones at 4:23am Saturday. An all-clear followed 11 minutes later.", "ml": "ശനിയാഴ്ച പുലർച്ചെ 4:23ന് ആഭ്യന്തര മന്ത്രാലയം ഫോണുകളിൽ മിസൈൽ മുന്നറിയിപ്പ് നൽകി. 11 മിനിറ്റിന് ശേഷം സുരക്ഷിതമെന്ന് അറിയിച്ചു."},
+    {"card": "Emirates · until notice", "text": "Emirates suspended check-in for flights leaving Dubai until further notice. Passengers told not to go to the airport.", "ml": "ദുബായിൽ നിന്നുള്ള ഫ്ലൈറ്റുകളുടെ ചെക്ക്-ഇൻ എമിറേറ്റ്സ് നിർത്തി. അറിയിപ്പ് വരെ എയർപോർട്ടിലേക്ക് പോകരുത്."},
+    {"card": "DXB and DWC delays", "text": "Dubai Airports said flights were delayed or cancelled after a temporary partial closure of UAE airspace.", "ml": "യുഎഇ വ്യോമപാത ഭാഗികമായി അടച്ചതിനാൽ DXB, DWC വിമാനത്താവളങ്ങളിൽ വിമാനങ്ങൾ വൈകുകയും റദ്ദാവുകയും ചെയ്തു."},
+    {"card": "Follow official updates", "text": "The Interior Ministry asks residents to stay in a safe place and follow only official channels.", "ml": "സുരക്ഷിത സ്ഥലത്ത് തുടരുക. ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം പിന്തുടരുക."}
+  ],
+  "question": "IS YOUR FLIGHT AFFECTED?",
+  "question_ml": "നിങ്ങളുടെ യാത്രയെ ഇത് ബാധിച്ചോ?",
+  "caption": {
+    "en": "Emirates has suspended check-in for flights leaving Dubai until further notice.\nThe Interior Ministry sent a missile threat alert to phones at 4:23am on Saturday, with an all-clear minutes later. Emirates asked passengers not to go to the airport, and Dubai Airports said flights at DXB and DWC were delayed or cancelled after a temporary partial closure of UAE airspace. flydubai also cancelled some flights. Check your airline's website before you travel and follow only official updates. Is your flight affected?",
+    "ml": "ദുബായിൽ നിന്നുള്ള എമിറേറ്റ്സ് ചെക്ക്-ഇൻ താൽക്കാലികമായി നിർത്തി, യാത്രയ്ക്ക് മുമ്പ് ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് നോക്കുക.",
+    "hi": "दुबई से एमिरेट्स की चेक-इन अगली सूचना तक रुकी, यात्रा से पहले फ्लाइट स्टेटस देखें।",
+    "bn": "দুবাই থেকে এমিরেটসের চেক-ইন পরবর্তী নোটিশ পর্যন্ত বন্ধ, যাত্রার আগে ফ্লাইট স্ট্যাটাস দেখুন।",
+    "search": "emirates check in suspended dubai airport flights cancelled uae missile alert january 2"
+  },
+  "hashtags": ["#Emirates", "#DubaiAirport", "#UAENews"],
+  "sources": [
+    "https://gulfnews.com/business/aviation/emirates-temporarily-suspends-check-in-for-all-flights-departing-dubai-1.500802983",
+    "https://www.khaleejtimes.com/business/aviation/emirates-suspends-check-in-flights-departing-dubai-january-2",
+    "https://gulfbusiness.com/en/2027/aviation/dubai-flight-disruptions-emirates-suspends-check-ins-flydubai-cancels-multiple-flights-amid-missile-threat/",
+    "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+    "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities"
+  ]
+}
