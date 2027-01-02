@@ -1,0 +1,32 @@
+{
+  "id": "emirates-checkin-resumes-20270102",
+  "type": "uae_news",
+  "breaking": false,
+  "league": "UAE News",
+  "date": "2 Jan",
+  "headline_card": ["EMIRATES CHECK-IN", "RESUMES AT DXB", "SOME FLIGHTS OFF"],
+  "hook_ml": "ദുബായ് എയർപോർട്ടിൽ എമിറേറ്റ്സ് ചെക്ക്-ഇൻ വീണ്ടും തുടങ്ങി. പക്ഷേ ചില ഫ്ലൈറ്റുകൾ ഇപ്പോഴും റദ്ദാണ്.",
+  "beats": [
+    {"card": "Check-in back · DXB", "text": "Emirates says check-in has resumed for flights leaving Dubai International, hours after it was suspended on Saturday.", "ml": "ശനിയാഴ്ച രാവിലെ നിർത്തിവെച്ച ചെക്ക്-ഇൻ ദുബായ് ഇന്റർനാഷണലിൽ എമിറേറ്റ്സ് വീണ്ടും തുടങ്ങി."},
+    {"card": "23 departures cancelled", "text": "Gulf News listed 23 Emirates departures cancelled for 2 January, and the airline says some flights remain cancelled.", "ml": "ജനുവരി 2ലെ 23 എമിറേറ്റ്സ് ഫ്ലൈറ്റുകൾ റദ്ദാക്കി. ചില ഫ്ലൈറ്റുകൾ ഇപ്പോഴും റദ്ദാണ്."},
+    {"card": "Check before you leave", "text": "Check your flight on the Emirates app or website first. Rebooking and refunds are through Manage Booking.", "ml": "എയർപോർട്ടിലേക്ക് പോകും മുമ്പ് ആപ്പിലോ വെബ്സൈറ്റിലോ ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് നോക്കുക. റീബുക്കിംഗും റീഫണ്ടും Manage Booking വഴി."},
+    {"card": "Another MoD warning", "text": "The Defence Ministry issued another missile threat warning late Saturday morning. Follow only official updates.", "ml": "ശനിയാഴ്ച രാവിലെ പ്രതിരോധ മന്ത്രാലയം വീണ്ടും മിസൈൽ മുന്നറിയിപ്പ് നൽകി. ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം പിന്തുടരുക."}
+  ],
+  "question": "IS YOUR FLIGHT ON TIME?",
+  "question_ml": "നിങ്ങളുടെ ഫ്ലൈറ്റ് കൃത്യസമയത്താണോ?",
+  "caption": {
+    "en": "Emirates has resumed check-in at Dubai International, but some flights are still cancelled.\nCheck-in was suspended early on Saturday after a missile threat alert and a temporary partial closure of UAE airspace. Gulf News listed 23 Emirates departures cancelled for 2 January. Check your flight status on the Emirates app or website before going to the airport, and use Manage Booking to rebook or get a refund. The Defence Ministry issued another missile threat warning later in the morning, so follow only official updates. Is your flight on time?",
+    "ml": "ദുബായ് എയർപോർട്ടിൽ എമിറേറ്റ്സ് ചെക്ക്-ഇൻ വീണ്ടും തുടങ്ങി, യാത്രയ്ക്ക് മുമ്പ് ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് നോക്കുക.",
+    "hi": "दुबई एयरपोर्ट पर एमिरेट्स की चेक-इन फिर शुरू, जाने से पहले फ्लाइट स्टेटस देखें।",
+    "bn": "দুবাই বিমানবন্দরে এমিরেটসের চেক-ইন আবার চালু, যাওয়ার আগে ফ্লাইট স্ট্যাটাস দেখুন।",
+    "search": "emirates check in resumed dubai airport dxb flights cancelled january 2 uae"
+  },
+  "hashtags": ["#Emirates", "#DubaiAirport", "#UAENews"],
+  "sources": [
+    "https://www.emirates247.com/uae/emirates-update-airline-resumes-passenger-check-in-at-dubai-international-airport/9504",
+    "https://www.theweek.in/news/middle-east/2027/01/02/dubai-airport-operations-update-emirates-flight-check-ins.html",
+    "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094",
+    "https://gulfnews.com/business/aviation/emirates-suspends-dubai-check-in-cancels-23-flights-as-iran-war-escalates-full-list-1.500803107",
+    "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-2-2027"
+  ]
+}
